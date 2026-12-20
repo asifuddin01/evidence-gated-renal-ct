@@ -1,0 +1,23 @@
+{
+ "score": "fluid_frac",
+ "features": [
+  "fluid_frac"
+ ],
+ "model": null,
+ "t_present": 0.423386,
+ "t_absent": 0.157269,
+ "spec_target": 0.99,
+ "ppv_min": 0.7,
+ "sens_absent": 0.95,
+ "cv_auc": {
+  "A": 0.7511,
+  "B": 0.7409
+ },
+ "test": {
+  "n": 1149,
+  "present_tp": 10,
+  "present_n": 18,
+  "absent_tn": 171,
+  "absent_n": 174
+ }
+}

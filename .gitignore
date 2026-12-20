@@ -1,0 +1,72 @@
+# Keeps data, model weights, large outputs and anything private out of this repository.
+# A pattern here does not untrack a file that is already committed; check `git status` before every commit.
+
+# --- private: never in this repository ---
+private/
+*_key.csv
+*ratings*.csv
+*_texts.csv
+*_review.csv
+A1b_rating/
+eval_scans.csv
+scans_analysed.csv
+sas_url.txt
+token
+*.token
+.env
+
+# --- images, masks and scans ---
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.nrrd
+*.dcm
+
+# --- per-case and large tables, documents and archives ---
+*.npz
+*.npy
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.jsonl
+*.xlsx
+*.docx
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# --- model weights and checkpoints ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+ckpt_*/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+
+# --- data, environments and caches, if the repository sits beside them ---
+data/
+envs/
+.venv/
+venv/
+_hf/
+_totalseg/
+_torch/
+_pipcache/
+
+# --- logs, notebook checkpoints, editor and OS files ---
+*.log
+*.tmp
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+{
+ "seed": 2030,
+ "caps": {
+  "stone": 120,
+  "hydronephrosis": 120,
+  "cyst": 120,
+  "no renal finding": 160
+ },
+ "n": 476,
+ "sha256_of_scan_list": "e4543c1413a839bc",
+ "pool": 2339,
+ "excluded_design_seen": 106,
+ "labels": {
+  "cyst": "renal_cyst",
+  "hydronephrosis": "hydronephrosis",
+  "stone": "stage9c/stone_labels.parquet"
+ },
+ "rule": "strata by rarest positive report label (stone > hydronephrosis > cyst > none); simple random sample within stratum; weight = stratum pool size / stratum sample size"
+}

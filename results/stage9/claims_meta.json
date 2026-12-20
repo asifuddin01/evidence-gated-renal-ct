@@ -1,0 +1,49 @@
+{
+ "claims_version": "9.2",
+ "engine": "8.3.4",
+ "hydro_single_threshold": {
+  "feature": "fluid_frac",
+  "threshold": 0.324025,
+  "target_specificity": 0.95,
+  "fitted_on": "train",
+  "label": "hydronephrosis",
+  "n_train": 4392,
+  "n_test": 1149,
+  "test": {
+   "tp": 36,
+   "fn": 74,
+   "tn": 991,
+   "fp": 48
+  }
+ },
+ "hydro_rule": {
+  "score": "fluid_frac",
+  "features": [
+   "fluid_frac"
+  ],
+  "model": null,
+  "t_present": 0.423386,
+  "t_absent": 0.157269,
+  "spec_target": 0.99,
+  "ppv_min": 0.7,
+  "sens_absent": 0.95,
+  "cv_auc": {
+   "A": 0.7511,
+   "B": 0.7409
+  },
+  "test": {
+   "n": 1149,
+   "present_tp": 10,
+   "present_n": 18,
+   "absent_tn": 171,
+   "absent_n": 174
+  }
+ },
+ "atypical": {
+  "length_mm": 180.0,
+  "volume_ml": 600.0,
+  "contrast_p50_hu": 50.0
+ },
+ "n_scans": 12421,
+ "n_kidneys": 24462
+}

@@ -1,0 +1,10 @@
+{
+ "template_version": "10.2",
+ "n_reports": 12421,
+ "verifier_failures": 0,
+ "scope": "Scope: automated measurement of kidney size and renal cysts (cortical or exophytic, 1 cm or larger, contrast-enhanced scans only). Not assessed: hydronephrosis, renal calculi, solid renal masses, and cysts that are central, smaller than 1 cm or on non-contrast scans.",
+ "max_listed_cysts": 4,
+ "claims_versions": [
+  "9.2"
+ ]
+}

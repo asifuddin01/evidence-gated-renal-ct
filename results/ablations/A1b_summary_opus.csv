@@ -1,0 +1,19 @@
+rater,measure,k,n,share,ci,weighted
+opus,rewrites with a meaning change (rater),12,476,0.025210084033613446,0.014–0.044,0.020810175288584868
+opus,  number_changed,0,476,0.0,0.000–0.008,0.0
+opus,  number_dropped,0,476,0.0,0.000–0.008,0.0
+opus,  side_changed,0,476,0.0,0.000–0.008,0.0
+opus,  finding_added,0,476,0.0,0.000–0.008,0.0
+opus,  finding_dropped,12,476,0.025210084033613446,0.014–0.044,0.020810175288584868
+opus,  absence_or_normal_added,0,476,0.0,0.000–0.008,0.0
+opus,  characterisation_added,0,476,0.0,0.000–0.008,0.0
+opus,  other,0,476,0.0,0.000–0.008,0.0
+opus,blocked by the verifier (content checks 1-2),2,476,0.004201680672268907,0.001–0.015,0.001646002565198803
+opus,  changed rewrites blocked (sensitivity),0,12,0.0,0.000–0.242,0.0
+opus,"  changed rewrites passed (residual), share of changed",12,12,1.0,0.758–1.000,1.0000000000000002
+opus,"  changed rewrites passed (residual), share of all rewrites",12,476,0.025210084033613446,0.014–0.044,0.020810175288584868
+opus,  faithful rewrites blocked (false alarm),2,464,0.004310344827586207,0.001–0.016,0.0016809841398054864
+opus,without characterisation-only changes: changed,12,476,0.025210084033613446,0.014–0.044,0.020810175288584868
+opus,  blocked (sensitivity),0,12,0.0,0.000–0.242,0.0
+opus,"  passed (residual), share of all rewrites",12,476,0.025210084033613446,0.014–0.044,0.020810175288584868
+opus,fails only the layout check (check 3),428,476,0.8991596638655462,0.869–0.923,0.9024796921761435

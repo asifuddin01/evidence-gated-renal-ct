@@ -1,0 +1,709 @@
+case,side,src,phase_gt,length_mm_gt,volume_ml_gt,reliable_gt,atypical_gt,stated_gt,length_gt,cysts_gt,phase_seg,length_mm_seg,volume_ml_seg,reliable_seg,atypical_seg,stated_seg,length_seg,cysts_seg,seg
+amos_0001,R,AMOS22,native,111.787,150.834,True,False,True,11.2 cm,[],native,112.112,161.576,True,False,True,11.2 cm,[],ours
+amos_0001,L,AMOS22,native,119.075,166.699,True,False,True,11.9 cm,[],native,119.239,172.025,True,False,True,11.9 cm,[],ours
+amos_0009,R,AMOS22,contrast,115.437,146.582,True,False,True,11.5 cm,[],contrast,114.242,150.994,True,False,True,11.4 cm,[],ours
+amos_0009,L,AMOS22,contrast,121.407,177.7,True,False,True,12.1 cm,[],contrast,120.98,181.626,False,False,False,,[],ours
+amos_0027,R,AMOS22,contrast,97.918,105.76,True,False,True,9.8 cm,[],contrast,101.601,115.804,True,False,True,10.2 cm,[],ours
+amos_0027,L,AMOS22,contrast,100.305,117.024,True,False,True,10.0 cm,[],contrast,100.748,123.809,True,False,True,10.1 cm,[],ours
+amos_0032,R,AMOS22,contrast,114.999,169.455,True,False,True,11.5 cm,[],contrast,114.642,183.656,True,False,True,11.5 cm,[],ours
+amos_0032,L,AMOS22,contrast,126.462,179.041,True,False,True,12.6 cm,[],contrast,128.177,193.517,True,False,True,12.8 cm,[],ours
+amos_0034,R,AMOS22,contrast,106.715,154.125,True,False,True,10.7 cm,[],contrast,105.82,158.354,True,False,True,10.6 cm,[],ours
+amos_0034,L,AMOS22,contrast,121.533,149.264,True,False,True,12.2 cm,[],contrast,122.205,152.205,True,False,True,12.2 cm,[],ours
+amos_0051,R,AMOS22,native,109.976,119.92,True,False,True,11.0 cm,[],native,109.778,120.732,True,False,True,11.0 cm,[],ours
+amos_0051,L,AMOS22,native,122.571,147.771,True,False,True,12.3 cm,[],native,122.288,145.767,True,False,True,12.2 cm,[],ours
+amos_0052,R,AMOS22,native,105.848,94.943,True,False,True,10.6 cm,[],native,94.662,89.185,True,False,True,9.5 cm,[],ours
+amos_0052,L,AMOS22,native,108.061,90.901,True,False,True,10.8 cm,[],native,104.115,91.665,True,False,True,10.4 cm,[],ours
+amos_0056,R,AMOS22,native,110.738,150.319,True,False,True,11.1 cm,[],native,113.177,157.41,True,False,True,11.3 cm,[],ours
+amos_0056,L,AMOS22,native,115.434,149.097,True,False,True,11.5 cm,[],native,117.271,164.845,True,False,True,11.7 cm,[],ours
+amos_0060,R,AMOS22,native,114.481,130.36,True,False,True,11.4 cm,[],native,114.043,133.858,True,False,True,11.4 cm,[],ours
+amos_0060,L,AMOS22,native,120.86,150.023,True,False,True,12.1 cm,[],native,123.591,153.297,True,False,True,12.4 cm,[],ours
+amos_0067,R,AMOS22,contrast,99.506,143.38,True,False,True,10.0 cm,[],contrast,100.675,155.187,True,False,True,10.1 cm,[],ours
+amos_0067,L,AMOS22,contrast,103.754,137.593,True,False,True,10.4 cm,[],contrast,107.384,144.215,True,False,True,10.7 cm,[],ours
+amos_0071,R,AMOS22,contrast,121.07,157.643,True,False,True,12.1 cm,[],contrast,121.917,173.212,True,False,True,12.2 cm,[],ours
+amos_0071,L,AMOS22,contrast,119.532,157.106,True,False,True,12.0 cm,[],contrast,121.014,179.319,True,False,True,12.1 cm,[],ours
+amos_0076,R,AMOS22,native,95.608,101.074,True,False,True,9.6 cm,[],native,95.728,111.525,True,False,True,9.6 cm,[],ours
+amos_0076,L,AMOS22,native,110.944,117.643,True,False,True,11.1 cm,[],native,112.671,127.741,True,False,True,11.3 cm,[],ours
+amos_0079,R,AMOS22,native,107.181,120.53,True,False,True,10.7 cm,[],native,107.118,126.025,True,False,True,10.7 cm,[],ours
+amos_0079,L,AMOS22,native,121.219,158.426,True,False,True,12.1 cm,[],native,121.059,163.722,True,False,True,12.1 cm,[],ours
+amos_0085,R,AMOS22,contrast,97.027,110.191,True,False,True,9.7 cm,[],contrast,99.023,117.42,True,False,True,9.9 cm,[],ours
+amos_0085,L,AMOS22,contrast,110.054,112.377,True,False,True,11.0 cm,[],contrast,110.59,117.8,True,False,True,11.1 cm,[],ours
+amos_0106,R,AMOS22,native,101.9,112.304,True,False,True,10.2 cm,[],native,105.219,121.105,True,False,True,10.5 cm,[],ours
+amos_0106,L,AMOS22,native,99.913,107.364,True,False,True,10.0 cm,[],native,101.155,116.824,True,False,True,10.1 cm,[],ours
+amos_0119,R,AMOS22,contrast,104.937,117.614,True,False,True,10.5 cm,[],contrast,108.162,124.145,True,False,True,10.8 cm,[],ours
+amos_0119,L,AMOS22,contrast,103.905,126.582,True,False,True,10.4 cm,[],contrast,104.867,130.508,True,False,True,10.5 cm,[],ours
+amos_0121,R,AMOS22,contrast,107.945,148.444,True,False,True,10.8 cm,[],contrast,109.409,156.123,False,False,False,,[],ours
+amos_0121,L,AMOS22,contrast,90.347,56.778,True,False,True,9.0 cm,[],contrast,91.235,86.959,True,True,False,,[],ours
+amos_0127,R,AMOS22,native,138.212,204.986,True,False,True,13.8 cm,[],native,142.055,203.011,True,False,True,14.2 cm,[],ours
+amos_0127,L,AMOS22,native,137.678,238.889,True,False,True,13.8 cm,[],native,141.653,217.027,True,False,True,14.2 cm,[],ours
+amos_0150,R,AMOS22,native,106.597,187.064,True,False,True,10.7 cm,[],native,108.627,189.337,True,False,True,10.9 cm,[],ours
+amos_0150,L,AMOS22,native,115.025,181.801,True,False,True,11.5 cm,[],native,108.43,186.733,True,False,True,10.8 cm,[],ours
+amos_0174,R,AMOS22,contrast,121.057,179.845,True,False,True,12.1 cm,[],contrast,118.562,193.449,True,False,True,11.9 cm,[],ours
+amos_0174,L,AMOS22,contrast,119.329,178.567,True,False,True,11.9 cm,[],contrast,122.239,190.889,True,False,True,12.2 cm,[],ours
+amos_0177,R,AMOS22,contrast,106.737,120.382,True,False,True,10.7 cm,[],contrast,106.953,129.72,True,False,True,10.7 cm,[],ours
+amos_0177,L,AMOS22,contrast,105.616,114.202,True,False,True,10.6 cm,[],contrast,108.272,124.017,True,False,True,10.8 cm,[],ours
+amos_0181,R,AMOS22,contrast,108.001,127.425,True,False,True,10.8 cm,[],contrast,112.637,135.806,True,False,True,11.3 cm,[],ours
+amos_0181,L,AMOS22,contrast,114.074,137.894,True,False,True,11.4 cm,[],contrast,113.292,138.251,True,False,True,11.3 cm,[],ours
+amos_0184,R,AMOS22,contrast,107.739,137.104,True,False,True,10.8 cm,[],contrast,109.195,145.591,True,False,True,10.9 cm,[],ours
+amos_0184,L,AMOS22,contrast,113.253,152.701,True,False,True,11.3 cm,[],contrast,115.556,164.403,True,False,True,11.6 cm,[],ours
+amos_0197,R,AMOS22,contrast,125.927,166.254,True,False,True,12.6 cm,[],contrast,120.86,391.302,True,True,False,,[],ours
+amos_0197,L,AMOS22,contrast,123.369,167.458,True,False,True,12.3 cm,[],contrast,126.7,176.188,True,False,True,12.7 cm,[],ours
+amos_0212,R,AMOS22,native,110.06,127.754,True,False,True,11.0 cm,[],native,112.583,124.506,True,False,True,11.3 cm,[],ours
+amos_0212,L,AMOS22,native,110.952,129.583,True,False,True,11.1 cm,[],native,111.247,131.961,True,False,True,11.1 cm,[],ours
+amos_0235,R,AMOS22,contrast,118.002,160.762,True,False,True,11.8 cm,[],contrast,121.687,168.249,True,False,True,12.2 cm,[],ours
+amos_0235,L,AMOS22,contrast,114.223,143.351,True,False,True,11.4 cm,[],contrast,117.48,149.741,True,False,True,11.7 cm,[],ours
+amos_0245,R,AMOS22,native,98.429,92.856,True,False,True,9.8 cm,[],native,100.399,92.567,True,False,True,10.0 cm,[],ours
+amos_0245,L,AMOS22,native,94.587,92.724,True,False,True,9.5 cm,[],native,96.974,88.945,True,False,True,9.7 cm,[],ours
+amos_0255,R,AMOS22,contrast,114.292,150.095,True,False,True,11.4 cm,[],contrast,115.095,166.943,True,False,True,11.5 cm,[],ours
+amos_0255,L,AMOS22,contrast,112.39,147.445,True,False,True,11.2 cm,[],contrast,112.178,158.529,True,False,True,11.2 cm,[],ours
+amos_0272,R,AMOS22,contrast,110.699,134.401,True,False,True,11.1 cm,[],contrast,111.687,146.568,True,False,True,11.2 cm,[],ours
+amos_0272,L,AMOS22,contrast,104.922,137.986,True,False,True,10.5 cm,['1.3 cm'],contrast,105.96,149.836,True,False,True,10.6 cm,[],ours
+amos_0292,R,AMOS22,native,115.339,125.562,True,False,True,11.5 cm,[],native,115.446,127.412,True,False,True,11.5 cm,[],ours
+amos_0292,L,AMOS22,native,107.146,136.47,True,False,True,10.7 cm,[],native,109.895,136.95,False,False,False,,[],ours
+amos_0294,R,AMOS22,contrast,111.773,212.695,True,False,True,11.2 cm,[],contrast,112.266,226.269,True,False,True,11.2 cm,[],ours
+amos_0294,L,AMOS22,contrast,114.018,229.048,True,False,True,11.4 cm,['2.0 cm'],contrast,115.491,246.479,True,False,True,11.5 cm,['2.0 cm'],ours
+amos_0296,R,AMOS22,native,92.955,77.214,True,False,True,9.3 cm,[],native,94.279,83.239,True,False,True,9.4 cm,[],ours
+amos_0296,L,AMOS22,native,85.034,62.054,True,False,True,8.5 cm,[],native,85.309,64.531,True,False,True,8.5 cm,[],ours
+amos_0297,R,AMOS22,contrast,122.107,198.036,True,False,True,12.2 cm,[],contrast,122.413,210.458,True,False,True,12.2 cm,[],ours
+amos_0297,L,AMOS22,contrast,119.413,191.739,True,False,True,11.9 cm,[],contrast,118.991,201.498,True,False,True,11.9 cm,[],ours
+amos_0311,R,AMOS22,contrast,91.093,103.602,True,False,True,9.1 cm,[],contrast,91.404,105.766,True,False,True,9.1 cm,[],ours
+amos_0311,L,AMOS22,contrast,98.965,122.344,True,False,True,9.9 cm,[],contrast,99.966,126.44,True,False,True,10.0 cm,[],ours
+amos_0317,R,AMOS22,contrast,110.638,125.821,True,False,True,11.1 cm,[],contrast,110.96,128.626,True,False,True,11.1 cm,[],ours
+amos_0317,L,AMOS22,contrast,104.02,117.353,True,False,True,10.4 cm,[],contrast,103.631,123.491,True,False,True,10.4 cm,[],ours
+amos_0325,R,AMOS22,native,113.298,134.498,True,False,True,11.3 cm,[],native,114.735,138.536,True,False,True,11.5 cm,[],ours
+amos_0325,L,AMOS22,native,122.451,161.016,True,False,True,12.2 cm,[],native,124.862,163.599,True,False,True,12.5 cm,[],ours
+amos_0339,R,AMOS22,native,106.405,133.07,True,False,True,10.6 cm,[],native,107.792,137.811,True,False,True,10.8 cm,[],ours
+amos_0339,L,AMOS22,native,110.97,170.277,True,False,True,11.1 cm,[],native,112.487,166.984,True,False,True,11.2 cm,[],ours
+amos_0341,R,AMOS22,contrast,115.912,130.919,True,False,True,11.6 cm,[],contrast,119.096,133.722,True,False,True,11.9 cm,[],ours
+amos_0341,L,AMOS22,contrast,111.906,143.012,True,False,True,11.2 cm,[],contrast,112.536,156.738,True,False,True,11.3 cm,[],ours
+amos_0352,R,AMOS22,contrast,128.701,170.436,True,False,True,12.9 cm,[],contrast,128.898,185.001,True,False,True,12.9 cm,[],ours
+amos_0352,L,AMOS22,contrast,135.552,171.282,True,False,True,13.6 cm,[],contrast,138.225,188.513,True,False,True,13.8 cm,[],ours
+amos_0358,R,AMOS22,native,126.365,169.307,True,False,True,12.6 cm,[],native,128.756,193.694,True,False,True,12.9 cm,[],ours
+amos_0358,L,AMOS22,native,125.278,152.044,True,False,True,12.5 cm,[],native,125.94,160.19,True,False,True,12.6 cm,[],ours
+amos_0365,R,AMOS22,native,109.378,138.443,True,False,True,10.9 cm,[],native,108.163,141.13,True,False,True,10.8 cm,[],ours
+amos_0365,L,AMOS22,native,102.979,134.014,True,False,True,10.3 cm,[],native,100.751,132.57,True,False,True,10.1 cm,[],ours
+amos_0373,R,AMOS22,native,86.604,86.569,True,False,True,8.7 cm,[],native,88.871,88.426,True,False,True,8.9 cm,[],ours
+amos_0373,L,AMOS22,native,88.49,101.831,True,False,True,8.8 cm,[],native,90.174,107.331,True,False,True,9.0 cm,[],ours
+amos_0390,R,AMOS22,native,100.618,133.786,True,False,True,10.1 cm,[],native,101.885,130.01,True,False,True,10.2 cm,[],ours
+amos_0390,L,AMOS22,native,106.028,141.899,True,False,True,10.6 cm,[],native,108.545,146.437,True,False,True,10.9 cm,[],ours
+amos_0404,R,AMOS22,native,117.264,151.501,True,False,True,11.7 cm,[],native,118.663,149.401,True,False,True,11.9 cm,[],ours
+amos_0404,L,AMOS22,native,123.94,179.638,True,False,True,12.4 cm,[],native,123.896,174.314,True,False,True,12.4 cm,[],ours
+amos_0410,R,AMOS22,native,119.872,303.946,True,False,True,12.0 cm,[],native,123.923,323.635,True,False,True,12.4 cm,[],ours
+amos_0410,L,AMOS22,native,129.501,329.624,True,False,True,13.0 cm,[],native,133.175,349.469,True,False,True,13.3 cm,[],ours
+case_00002,R,KiTS23,contrast,124.209,275.797,True,False,True,12.4 cm,['5.6 cm'],contrast,125.513,281.73,True,False,True,12.6 cm,['5.8 cm'],ours
+case_00002,L,KiTS23,contrast,126.481,286.817,True,False,True,12.6 cm,['4.4 cm'],contrast,128.256,290.194,True,False,True,12.8 cm,['4.5 cm'],ours
+case_00004,R,KiTS23,indeterminate,119.203,198.25,True,False,True,11.9 cm,[],indeterminate,119.71,199.669,True,False,True,12.0 cm,[],ours
+case_00004,L,KiTS23,indeterminate,128.414,251.965,True,False,True,12.8 cm,[],indeterminate,131.375,257.362,True,False,True,13.1 cm,[],ours
+case_00013,R,KiTS23,contrast,112.866,167.074,True,False,True,11.3 cm,[],contrast,109.853,160.155,True,False,True,11.0 cm,[],ours
+case_00013,L,KiTS23,contrast,114.244,136.052,True,False,True,11.4 cm,[],contrast,113.061,135.853,True,False,True,11.3 cm,[],ours
+case_00014,R,KiTS23,contrast,124.167,176.146,True,False,True,12.4 cm,[],contrast,123.613,190.179,True,False,True,12.4 cm,[],ours
+case_00014,L,KiTS23,contrast,114.632,142.672,True,False,True,11.5 cm,[],contrast,112.591,143.848,True,False,True,11.3 cm,[],ours
+case_00019,R,KiTS23,contrast,125.353,246.589,True,False,True,12.5 cm,[],contrast,125.241,244.714,True,False,True,12.5 cm,[],ours
+case_00019,L,KiTS23,contrast,144.962,260.999,True,False,True,14.5 cm,[],contrast,143.183,263.029,True,False,True,14.3 cm,[],ours
+case_00023,R,KiTS23,contrast,127.705,248.682,True,False,True,12.8 cm,[],contrast,129.144,252.193,True,False,True,12.9 cm,[],ours
+case_00023,L,KiTS23,contrast,148.108,280.84,True,False,True,14.8 cm,[],contrast,148.285,288.736,True,False,True,14.8 cm,[],ours
+case_00025,R,KiTS23,contrast,124.607,211.211,True,False,True,12.5 cm,[],contrast,122.189,212.19,True,False,True,12.2 cm,[],ours
+case_00025,L,KiTS23,contrast,163.164,698.717,True,True,False,,[],contrast,165.503,702.313,True,True,False,,[],ours
+case_00026,R,KiTS23,contrast,157.672,615.825,True,True,False,,[],contrast,157.042,604.507,True,True,False,,[],ours
+case_00026,L,KiTS23,contrast,139.761,321.287,True,False,True,14.0 cm,[],contrast,137.992,312.754,True,False,True,13.8 cm,[],ours
+case_00036,R,KiTS23,contrast,131.481,260.457,True,False,True,13.1 cm,[],contrast,127.511,259.839,True,False,True,12.8 cm,[],ours
+case_00036,L,KiTS23,contrast,145.579,394.898,True,False,True,14.6 cm,[],contrast,138.723,381.048,True,False,True,13.9 cm,[],ours
+case_00045,R,KiTS23,contrast,103.951,119.447,True,False,True,10.4 cm,['3.4 cm'],contrast,102.481,117.664,True,False,True,10.2 cm,['3.4 cm'],ours
+case_00045,L,KiTS23,contrast,100.495,148.519,True,False,True,10.0 cm,[],contrast,100.337,149.458,True,False,True,10.0 cm,[],ours
+case_00046,R,KiTS23,contrast,136.262,205.902,True,False,True,13.6 cm,[],contrast,133.542,219.606,True,False,True,13.4 cm,['2.5 cm'],ours
+case_00046,L,KiTS23,contrast,140.378,261.6,True,False,True,14.0 cm,['5.2 cm'],contrast,140.125,283.493,True,False,True,14.0 cm,"['3.1 cm', '5.3 cm']",ours
+case_00049,R,KiTS23,contrast,113.367,187.85,True,False,True,11.3 cm,[],contrast,111.151,185.852,True,False,True,11.1 cm,[],ours
+case_00049,L,KiTS23,contrast,118.499,230.483,True,False,True,11.8 cm,[],contrast,118.397,231.234,True,False,True,11.8 cm,[],ours
+case_00051,R,KiTS23,contrast,126.989,257.675,True,False,True,12.7 cm,['2.4 cm'],contrast,125.675,247.218,True,False,True,12.6 cm,[],ours
+case_00051,L,KiTS23,contrast,128.922,213.982,True,False,True,12.9 cm,[],contrast,128.957,212.006,True,False,True,12.9 cm,[],ours
+case_00053,R,KiTS23,contrast,96.588,142.0,True,False,True,9.7 cm,[],contrast,96.241,141.251,True,False,True,9.6 cm,[],ours
+case_00053,L,KiTS23,contrast,101.584,189.735,True,False,True,10.2 cm,['4.0 cm'],contrast,106.892,175.929,True,False,True,10.7 cm,['3.3 cm'],ours
+case_00056,R,KiTS23,contrast,192.374,998.553,True,True,False,,[],contrast,194.171,1022.012,True,True,False,,[],ours
+case_00056,L,KiTS23,contrast,150.607,296.231,True,False,True,15.1 cm,[],contrast,152.926,306.1,True,False,True,15.3 cm,[],ours
+case_00069,R,KiTS23,contrast,132.528,300.93,True,False,True,13.3 cm,['3.9 cm'],contrast,134.43,306.124,True,False,True,13.4 cm,['3.8 cm'],ours
+case_00069,L,KiTS23,contrast,138.075,323.753,True,False,True,13.8 cm,"['3.2 cm', '5.9 cm']",contrast,139.956,338.241,True,False,True,14.0 cm,"['3.3 cm', '5.9 cm']",ours
+case_00074,R,KiTS23,contrast,127.869,177.712,True,False,True,12.8 cm,[],contrast,130.292,200.193,True,False,True,13.0 cm,[],ours
+case_00074,L,KiTS23,contrast,129.296,179.293,True,False,True,12.9 cm,[],contrast,129.771,156.754,True,False,True,13.0 cm,[],ours
+case_00078,R,KiTS23,contrast,137.66,340.784,True,False,True,13.8 cm,[],contrast,136.239,340.987,True,False,True,13.6 cm,[],ours
+case_00078,L,KiTS23,contrast,170.667,985.755,True,True,False,,[],contrast,172.091,1037.398,True,True,False,,[],ours
+case_00081,R,KiTS23,contrast,147.02,298.999,True,False,True,14.7 cm,[],contrast,144.005,295.671,True,False,True,14.4 cm,[],ours
+case_00081,L,KiTS23,contrast,126.432,262.919,True,False,True,12.6 cm,[],contrast,128.248,263.669,True,False,True,12.8 cm,[],ours
+case_00084,R,KiTS23,contrast,157.108,408.102,True,False,True,15.7 cm,[],contrast,156.901,431.713,True,False,True,15.7 cm,[],ours
+case_00084,L,KiTS23,contrast,176.193,360.447,True,False,True,17.6 cm,"['2.2 cm', '5.2 cm']",contrast,174.659,400.652,False,False,False,,"['2.2 cm', '5.1 cm']",ours
+case_00089,R,KiTS23,contrast,116.467,235.16,True,False,True,11.6 cm,[],contrast,116.686,237.057,True,False,True,11.7 cm,[],ours
+case_00089,L,KiTS23,contrast,118.369,303.184,True,False,True,11.8 cm,[],contrast,118.613,311.486,True,False,True,11.9 cm,[],ours
+case_00094,R,KiTS23,contrast,142.399,319.36,True,False,True,14.2 cm,['2.5 cm'],contrast,141.959,306.037,True,False,True,14.2 cm,[],ours
+case_00094,L,KiTS23,contrast,137.546,304.534,True,False,True,13.8 cm,[],contrast,138.509,294.208,True,False,True,13.9 cm,[],ours
+case_00105,R,KiTS23,contrast,136.334,217.13,True,False,True,13.6 cm,['4.3 cm'],contrast,134.203,207.976,True,False,True,13.4 cm,['4.2 cm'],ours
+case_00105,L,KiTS23,contrast,123.265,148.51,True,False,True,12.3 cm,[],contrast,117.669,140.915,True,False,True,11.8 cm,[],ours
+case_00117,R,KiTS23,contrast,127.093,284.85,True,False,True,12.7 cm,[],contrast,127.374,284.82,True,False,True,12.7 cm,[],ours
+case_00117,L,KiTS23,contrast,152.651,359.786,True,False,True,15.3 cm,"['1.7 cm', '5.9 cm']",contrast,153.546,358.982,True,False,True,15.4 cm,"['1.8 cm', '6.0 cm']",ours
+case_00126,R,KiTS23,contrast,142.783,400.26,True,False,True,14.3 cm,[],contrast,140.837,393.83,True,False,True,14.1 cm,[],ours
+case_00126,L,KiTS23,contrast,154.156,365.669,True,False,True,15.4 cm,[],contrast,156.801,376.012,True,False,True,15.7 cm,[],ours
+case_00153,R,KiTS23,contrast,132.345,248.274,True,False,True,13.2 cm,[],contrast,132.459,248.044,True,False,True,13.2 cm,[],ours
+case_00153,L,KiTS23,contrast,131.879,223.075,True,False,True,13.2 cm,[],contrast,132.7,223.783,True,False,True,13.3 cm,[],ours
+case_00173,R,KiTS23,contrast,124.645,181.257,True,False,True,12.5 cm,[],contrast,125.891,194.732,True,False,True,12.6 cm,[],ours
+case_00173,L,KiTS23,contrast,126.887,209.674,True,False,True,12.7 cm,[],contrast,123.964,212.374,True,False,True,12.4 cm,[],ours
+case_00176,R,KiTS23,indeterminate,127.351,295.444,True,False,True,12.7 cm,[],indeterminate,128.968,307.555,True,False,True,12.9 cm,[],ours
+case_00176,L,KiTS23,indeterminate,123.006,301.018,True,False,True,12.3 cm,[],indeterminate,126.222,284.152,True,False,True,12.6 cm,[],ours
+case_00193,R,KiTS23,contrast,105.054,138.847,True,False,True,10.5 cm,['4.1 cm'],contrast,105.809,131.982,True,False,True,10.6 cm,['4.0 cm'],ours
+case_00193,L,KiTS23,contrast,104.548,126.152,True,False,True,10.5 cm,[],contrast,104.479,123.502,True,False,True,10.4 cm,[],ours
+case_00196,R,KiTS23,contrast,118.535,240.924,True,False,True,11.9 cm,[],contrast,118.699,233.042,True,False,True,11.9 cm,[],ours
+case_00196,L,KiTS23,contrast,120.549,254.148,True,False,True,12.1 cm,['4.7 cm'],contrast,120.348,253.318,True,False,True,12.0 cm,['4.4 cm'],ours
+case_00201,R,KiTS23,contrast,136.152,296.733,True,False,True,13.6 cm,[],contrast,136.159,301.028,True,False,True,13.6 cm,[],ours
+case_00201,L,KiTS23,contrast,138.037,304.903,True,False,True,13.8 cm,[],contrast,140.587,304.262,True,False,True,14.1 cm,[],ours
+case_00222,R,KiTS23,contrast,130.842,307.373,True,False,True,13.1 cm,[],contrast,131.628,313.261,True,False,True,13.2 cm,[],ours
+case_00222,L,KiTS23,contrast,137.732,387.113,True,False,True,13.8 cm,[],contrast,136.561,397.967,True,False,True,13.7 cm,[],ours
+case_00223,R,KiTS23,contrast,126.881,202.153,True,False,True,12.7 cm,[],contrast,126.435,198.59,True,False,True,12.6 cm,[],ours
+case_00223,L,KiTS23,contrast,182.773,970.378,True,True,False,,[],contrast,183.837,989.578,True,True,False,,[],ours
+case_00253,R,KiTS23,contrast,121.744,233.001,True,False,True,12.2 cm,[],contrast,121.196,219.581,True,False,True,12.1 cm,[],ours
+case_00253,L,KiTS23,contrast,117.999,194.284,True,False,True,11.8 cm,[],contrast,117.014,190.634,True,False,True,11.7 cm,[],ours
+case_00261,R,KiTS23,contrast,111.758,163.407,True,False,True,11.2 cm,[],contrast,112.082,167.815,True,False,True,11.2 cm,[],ours
+case_00261,L,KiTS23,contrast,125.738,237.05,True,False,True,12.6 cm,[],contrast,126.649,236.469,True,False,True,12.7 cm,[],ours
+case_00270,R,KiTS23,contrast,123.474,294.014,True,False,True,12.3 cm,[],contrast,122.118,291.082,True,False,True,12.2 cm,[],ours
+case_00270,L,KiTS23,contrast,135.853,239.404,True,False,True,13.6 cm,['3.1 cm'],contrast,135.57,239.744,True,False,True,13.6 cm,['3.1 cm'],ours
+case_00277,R,KiTS23,contrast,91.009,93.561,True,False,True,9.1 cm,[],contrast,88.794,95.459,True,False,True,8.9 cm,[],ours
+case_00277,L,KiTS23,contrast,109.235,157.049,True,False,True,10.9 cm,[],contrast,110.796,151.527,True,False,True,11.1 cm,[],ours
+case_00283,R,KiTS23,contrast,120.897,230.324,True,False,True,12.1 cm,[],contrast,121.936,225.501,True,False,True,12.2 cm,[],ours
+case_00283,L,KiTS23,contrast,119.966,323.307,True,False,True,12.0 cm,['3.6 cm'],contrast,120.031,320.273,True,False,True,12.0 cm,['3.6 cm'],ours
+case_00284,R,KiTS23,contrast,114.68,258.939,True,False,True,11.5 cm,['1.3 cm'],contrast,116.772,251.982,True,False,True,11.7 cm,[],ours
+case_00284,L,KiTS23,contrast,117.947,193.383,True,False,True,11.8 cm,[],contrast,181.868,629.858,False,True,False,,[],ours
+case_00285,R,KiTS23,contrast,118.425,181.155,True,False,True,11.8 cm,[],contrast,118.557,178.162,True,False,True,11.9 cm,[],ours
+case_00285,L,KiTS23,contrast,117.397,190.466,True,False,True,11.7 cm,[],contrast,117.929,187.748,True,False,True,11.8 cm,[],ours
+case_00288,R,KiTS23,contrast,106.977,133.301,True,False,True,10.7 cm,[],contrast,108.18,135.747,True,False,True,10.8 cm,[],ours
+case_00288,L,KiTS23,contrast,115.968,291.141,True,False,True,11.6 cm,['5.9 cm'],contrast,114.979,283.994,True,False,True,11.5 cm,[],ours
+case_00289,R,KiTS23,contrast,114.828,181.929,True,False,True,11.5 cm,[],contrast,114.801,178.608,True,False,True,11.5 cm,[],ours
+case_00289,L,KiTS23,contrast,122.217,248.026,True,False,True,12.2 cm,"['2.8 cm', '5.0 cm']",contrast,123.419,246.86,True,False,True,12.3 cm,"['2.8 cm', '5.0 cm']",ours
+case_00290,R,KiTS23,contrast,115.212,198.978,True,False,True,11.5 cm,['2.6 cm'],contrast,118.432,202.136,True,False,True,11.8 cm,[],ours
+case_00290,L,KiTS23,contrast,112.421,167.593,True,False,True,11.2 cm,[],contrast,114.398,165.518,True,False,True,11.4 cm,[],ours
+case_00292,R,KiTS23,indeterminate,128.097,329.957,True,False,True,12.8 cm,[],indeterminate,127.802,322.501,True,False,True,12.8 cm,[],ours
+case_00292,L,KiTS23,indeterminate,182.118,1578.113,True,True,False,,[],indeterminate,180.485,1541.907,True,True,False,,[],ours
+case_00296,R,KiTS23,contrast,109.313,147.263,True,False,True,10.9 cm,[],contrast,109.176,138.414,True,False,True,10.9 cm,[],ours
+case_00296,L,KiTS23,contrast,110.029,140.329,True,False,True,11.0 cm,[],contrast,107.657,135.507,True,False,True,10.8 cm,[],ours
+case_00401,R,KiTS23,indeterminate,149.669,332.522,True,False,True,15.0 cm,[],indeterminate,149.79,350.814,True,False,True,15.0 cm,[],ours
+case_00401,L,KiTS23,indeterminate,147.944,328.96,True,False,True,14.8 cm,[],indeterminate,150.165,357.656,True,False,True,15.0 cm,[],ours
+case_00418,R,KiTS23,contrast,167.522,811.745,True,True,False,,[],contrast,169.591,816.762,True,True,False,,[],ours
+case_00418,L,KiTS23,contrast,157.488,385.369,True,False,True,15.7 cm,[],contrast,156.057,389.734,True,False,True,15.6 cm,[],ours
+case_00434,R,KiTS23,contrast,119.891,212.15,True,False,True,12.0 cm,[],contrast,122.386,209.998,True,False,True,12.2 cm,[],ours
+case_00434,L,KiTS23,contrast,132.947,235.092,True,False,True,13.3 cm,[],contrast,131.455,237.803,True,False,True,13.1 cm,[],ours
+case_00437,R,KiTS23,contrast,83.88,134.058,True,False,True,8.4 cm,[],contrast,84.801,143.612,True,False,True,8.5 cm,[],ours
+case_00437,L,KiTS23,contrast,142.412,283.789,True,False,True,14.2 cm,[],contrast,140.188,283.502,True,False,True,14.0 cm,[],ours
+case_00441,R,KiTS23,contrast,97.345,128.578,True,False,True,9.7 cm,[],contrast,95.335,110.299,True,False,True,9.5 cm,[],ours
+case_00441,L,KiTS23,contrast,112.001,126.204,True,False,True,11.2 cm,[],contrast,104.266,109.791,True,False,True,10.4 cm,[],ours
+case_00442,R,KiTS23,contrast,135.146,246.747,True,False,True,13.5 cm,[],contrast,135.829,252.68,True,False,True,13.6 cm,[],ours
+case_00442,L,KiTS23,contrast,157.558,339.759,True,False,True,15.8 cm,['4.7 cm'],contrast,157.558,346.661,True,False,True,15.8 cm,['4.7 cm'],ours
+case_00448,R,KiTS23,contrast,135.577,279.005,True,False,True,13.6 cm,['4.8 cm'],contrast,135.805,269.202,True,False,True,13.6 cm,['4.7 cm'],ours
+case_00448,L,KiTS23,contrast,120.533,221.288,True,False,True,12.1 cm,[],contrast,121.833,212.996,True,False,True,12.2 cm,[],ours
+case_00455,R,KiTS23,contrast,116.371,200.342,True,False,True,11.6 cm,[],contrast,117.316,198.501,True,False,True,11.7 cm,[],ours
+case_00455,L,KiTS23,contrast,121.586,244.674,True,False,True,12.2 cm,['5.0 cm'],contrast,122.749,247.941,True,False,True,12.3 cm,['5.2 cm'],ours
+case_00458,R,KiTS23,contrast,110.227,168.08,True,False,True,11.0 cm,[],contrast,110.661,163.202,True,False,True,11.1 cm,[],ours
+case_00458,L,KiTS23,contrast,126.22,305.089,True,False,True,12.6 cm,[],contrast,125.421,293.845,True,False,True,12.5 cm,[],ours
+case_00463,R,KiTS23,contrast,101.831,160.688,True,False,True,10.2 cm,[],contrast,104.055,158.944,True,False,True,10.4 cm,[],ours
+case_00463,L,KiTS23,contrast,118.033,199.794,True,False,True,11.8 cm,[],contrast,120.624,195.662,True,False,True,12.1 cm,[],ours
+case_00464,R,KiTS23,contrast,119.661,189.607,True,False,True,12.0 cm,[],contrast,120.253,190.134,True,False,True,12.0 cm,[],ours
+case_00464,L,KiTS23,contrast,126.301,219.048,True,False,True,12.6 cm,[],contrast,129.024,223.018,True,False,True,12.9 cm,[],ours
+case_00465,R,KiTS23,contrast,162.055,355.706,True,False,True,16.2 cm,[],contrast,153.132,350.924,True,False,True,15.3 cm,[],ours
+case_00465,L,KiTS23,contrast,191.048,1008.236,True,True,False,,[],contrast,185.794,929.183,True,True,False,,[],ours
+case_00481,R,KiTS23,contrast,127.224,238.228,True,False,True,12.7 cm,[],contrast,124.776,229.435,True,False,True,12.5 cm,[],ours
+case_00481,L,KiTS23,contrast,169.736,776.329,True,True,False,,[],contrast,168.964,753.224,True,True,False,,[],ours
+case_00495,R,KiTS23,contrast,169.052,403.312,True,False,True,16.9 cm,[],contrast,165.039,388.827,True,False,True,16.5 cm,[],ours
+case_00495,L,KiTS23,contrast,150.409,318.372,True,False,True,15.0 cm,[],contrast,146.802,307.466,True,False,True,14.7 cm,[],ours
+case_00511,R,KiTS23,contrast,139.486,235.751,True,False,True,13.9 cm,[],contrast,136.652,227.483,True,False,True,13.7 cm,[],ours
+case_00511,L,KiTS23,contrast,137.768,268.865,True,False,True,13.8 cm,[],contrast,136.41,267.241,True,False,True,13.6 cm,[],ours
+case_00523,R,KiTS23,contrast,94.561,119.276,True,False,True,9.5 cm,['1.9 cm'],contrast,98.253,114.141,True,False,True,9.8 cm,[],ours
+case_00523,L,KiTS23,contrast,161.82,652.721,True,True,False,,[],contrast,153.908,630.107,True,True,False,,[],ours
+case_00524,R,KiTS23,contrast,125.879,253.004,True,False,True,12.6 cm,[],contrast,125.011,251.061,True,False,True,12.5 cm,[],ours
+case_00524,L,KiTS23,contrast,126.681,211.862,True,False,True,12.7 cm,[],contrast,128.34,209.973,True,False,True,12.8 cm,[],ours
+case_00529,R,KiTS23,contrast,103.089,153.563,True,False,True,10.3 cm,[],contrast,101.859,149.131,True,False,True,10.2 cm,[],ours
+case_00529,L,KiTS23,contrast,107.755,188.723,True,False,True,10.8 cm,[],contrast,106.917,182.433,True,False,True,10.7 cm,['2.1 cm'],ours
+case_00535,R,KiTS23,contrast,127.254,260.026,True,False,True,12.7 cm,['5.3 cm'],contrast,128.619,257.785,True,False,True,12.9 cm,['5.4 cm'],ours
+case_00535,L,KiTS23,contrast,130.468,219.202,True,False,True,13.0 cm,[],contrast,130.586,214.12,True,False,True,13.1 cm,[],ours
+case_00539,R,KiTS23,contrast,169.077,401.717,True,False,True,16.9 cm,[],contrast,169.193,381.924,True,False,True,16.9 cm,[],ours
+case_00539,L,KiTS23,contrast,183.301,721.656,True,True,False,,[],contrast,184.097,730.539,True,True,False,,[],ours
+case_00544,R,KiTS23,contrast,126.886,217.475,True,False,True,12.7 cm,[],contrast,126.045,208.114,True,False,True,12.6 cm,[],ours
+case_00544,L,KiTS23,contrast,151.088,234.688,True,False,True,15.1 cm,"['2.3 cm', '2.6 cm', '2.8 cm']",contrast,148.43,221.95,True,False,True,14.8 cm,['2.6 cm'],ours
+case_00545,R,KiTS23,contrast,141.09,286.296,True,False,True,14.1 cm,[],contrast,140.303,275.681,True,False,True,14.0 cm,[],ours
+case_00545,L,KiTS23,contrast,198.024,950.736,True,True,False,,[],contrast,198.293,888.614,True,True,False,,[],ours
+case_00546,R,KiTS23,contrast,136.948,302.858,True,False,True,13.7 cm,[],contrast,133.57,278.469,True,False,True,13.4 cm,[],ours
+case_00546,L,KiTS23,contrast,124.992,240.903,True,False,True,12.5 cm,[],contrast,127.942,227.873,True,False,True,12.8 cm,[],ours
+case_00560,R,KiTS23,contrast,73.534,62.877,True,False,True,7.4 cm,[],contrast,74.703,56.289,True,False,True,7.5 cm,[],ours
+case_00560,L,KiTS23,contrast,112.949,170.797,True,False,True,11.3 cm,[],contrast,109.898,156.113,True,False,True,11.0 cm,[],ours
+case_00562,R,KiTS23,contrast,114.651,206.396,True,False,True,11.5 cm,[],contrast,116.567,203.912,True,False,True,11.7 cm,[],ours
+case_00562,L,KiTS23,contrast,123.669,192.681,True,False,True,12.4 cm,[],contrast,125.378,191.992,True,False,True,12.5 cm,[],ours
+case_00570,R,KiTS23,contrast,131.071,198.846,True,False,True,13.1 cm,[],contrast,126.106,193.447,True,False,True,12.6 cm,[],ours
+case_00570,L,KiTS23,contrast,129.996,232.292,True,False,True,13.0 cm,[],contrast,128.353,228.075,True,False,True,12.8 cm,[],ours
+case_00585,R,KiTS23,contrast,123.553,197.168,True,False,True,12.4 cm,[],contrast,121.3,199.027,True,False,True,12.1 cm,[],ours
+case_00585,L,KiTS23,contrast,121.66,195.317,True,False,True,12.2 cm,[],contrast,123.88,197.488,True,False,True,12.4 cm,[],ours
+case_00586,R,KiTS23,contrast,121.867,181.091,True,False,True,12.2 cm,[],contrast,118.989,181.967,True,False,True,11.9 cm,[],ours
+case_00586,L,KiTS23,contrast,157.921,486.725,True,True,False,,[],contrast,159.284,492.999,True,True,False,,[],ours
+amos_0001,R,AMOS22,native,111.787,150.834,True,False,True,11.2 cm,[],native,114.393,158.171,True,False,True,11.4 cm,[],nnunet
+amos_0001,L,AMOS22,native,119.075,166.699,True,False,True,11.9 cm,[],native,120.174,171.415,True,False,True,12.0 cm,[],nnunet
+amos_0009,R,AMOS22,contrast,115.437,146.582,True,False,True,11.5 cm,[],contrast,112.232,145.326,True,False,True,11.2 cm,[],nnunet
+amos_0009,L,AMOS22,contrast,121.407,177.7,True,False,True,12.1 cm,[],contrast,117.469,175.489,True,False,True,11.7 cm,[],nnunet
+amos_0027,R,AMOS22,contrast,97.918,105.76,True,False,True,9.8 cm,[],contrast,99.017,107.011,True,False,True,9.9 cm,[],nnunet
+amos_0027,L,AMOS22,contrast,100.305,117.024,True,False,True,10.0 cm,[],contrast,98.737,117.168,True,False,True,9.9 cm,[],nnunet
+amos_0032,R,AMOS22,contrast,114.999,169.455,True,False,True,11.5 cm,[],contrast,112.413,168.961,True,False,True,11.2 cm,[],nnunet
+amos_0032,L,AMOS22,contrast,126.462,179.041,True,False,True,12.6 cm,[],contrast,126.711,181.662,True,False,True,12.7 cm,[],nnunet
+amos_0034,R,AMOS22,contrast,106.715,154.125,True,False,True,10.7 cm,[],contrast,105.885,150.392,True,False,True,10.6 cm,[],nnunet
+amos_0034,L,AMOS22,contrast,121.533,149.264,True,False,True,12.2 cm,[],contrast,121.478,148.212,True,False,True,12.1 cm,[],nnunet
+amos_0051,R,AMOS22,native,109.976,119.92,True,False,True,11.0 cm,[],native,111.402,120.72,True,False,True,11.1 cm,[],nnunet
+amos_0051,L,AMOS22,native,122.571,147.771,True,False,True,12.3 cm,[],native,122.135,149.631,True,False,True,12.2 cm,[],nnunet
+amos_0052,R,AMOS22,native,105.848,94.943,True,False,True,10.6 cm,[],native,105.693,100.492,True,False,True,10.6 cm,[],nnunet
+amos_0052,L,AMOS22,native,108.061,90.901,True,False,True,10.8 cm,[],native,107.98,91.869,True,False,True,10.8 cm,[],nnunet
+amos_0056,R,AMOS22,native,110.738,150.319,True,False,True,11.1 cm,[],native,111.151,160.571,True,False,True,11.1 cm,[],nnunet
+amos_0056,L,AMOS22,native,115.434,149.097,True,False,True,11.5 cm,[],native,119.098,161.432,True,False,True,11.9 cm,[],nnunet
+amos_0060,R,AMOS22,native,114.481,130.36,True,False,True,11.4 cm,[],native,112.294,129.732,True,False,True,11.2 cm,[],nnunet
+amos_0060,L,AMOS22,native,120.86,150.023,True,False,True,12.1 cm,[],native,120.622,146.696,True,False,True,12.1 cm,[],nnunet
+amos_0067,R,AMOS22,contrast,99.506,143.38,True,False,True,10.0 cm,[],contrast,98.723,147.953,True,False,True,9.9 cm,[],nnunet
+amos_0067,L,AMOS22,contrast,103.754,137.593,True,False,True,10.4 cm,[],contrast,103.514,139.343,True,False,True,10.4 cm,[],nnunet
+amos_0071,R,AMOS22,contrast,121.07,157.643,True,False,True,12.1 cm,[],contrast,118.03,156.949,True,False,True,11.8 cm,[],nnunet
+amos_0071,L,AMOS22,contrast,119.532,157.106,True,False,True,12.0 cm,[],contrast,118.22,161.345,True,False,True,11.8 cm,[],nnunet
+amos_0076,R,AMOS22,native,95.608,101.074,True,False,True,9.6 cm,[],native,95.689,106.406,True,False,True,9.6 cm,[],nnunet
+amos_0076,L,AMOS22,native,110.944,117.643,True,False,True,11.1 cm,[],native,110.431,122.646,True,False,True,11.0 cm,[],nnunet
+amos_0079,R,AMOS22,native,107.181,120.53,True,False,True,10.7 cm,[],native,106.453,125.708,True,False,True,10.6 cm,[],nnunet
+amos_0079,L,AMOS22,native,121.219,158.426,True,False,True,12.1 cm,[],native,125.159,159.16,True,False,True,12.5 cm,[],nnunet
+amos_0085,R,AMOS22,contrast,97.027,110.191,True,False,True,9.7 cm,[],contrast,96.836,110.529,True,False,True,9.7 cm,[],nnunet
+amos_0085,L,AMOS22,contrast,110.054,112.377,True,False,True,11.0 cm,[],contrast,110.069,113.951,True,False,True,11.0 cm,[],nnunet
+amos_0106,R,AMOS22,native,101.9,112.304,True,False,True,10.2 cm,[],native,102.937,115.631,True,False,True,10.3 cm,[],nnunet
+amos_0106,L,AMOS22,native,99.913,107.364,True,False,True,10.0 cm,[],native,101.739,107.579,True,False,True,10.2 cm,[],nnunet
+amos_0119,R,AMOS22,contrast,104.937,117.614,True,False,True,10.5 cm,[],contrast,104.879,117.324,True,False,True,10.5 cm,[],nnunet
+amos_0119,L,AMOS22,contrast,103.905,126.582,True,False,True,10.4 cm,[],contrast,104.15,125.876,True,False,True,10.4 cm,[],nnunet
+amos_0121,R,AMOS22,contrast,107.945,148.444,True,False,True,10.8 cm,[],contrast,106.486,149.303,True,False,True,10.6 cm,[],nnunet
+amos_0121,L,AMOS22,contrast,90.347,56.778,True,False,True,9.0 cm,[],contrast,90.21,77.996,True,True,False,,[],nnunet
+amos_0127,R,AMOS22,native,138.212,204.986,True,False,True,13.8 cm,[],native,141.23,182.158,True,False,True,14.1 cm,[],nnunet
+amos_0127,L,AMOS22,native,137.678,238.889,True,False,True,13.8 cm,[],native,137.832,243.778,True,False,True,13.8 cm,[],nnunet
+amos_0150,R,AMOS22,native,106.597,187.064,True,False,True,10.7 cm,[],native,106.706,190.041,True,False,True,10.7 cm,[],nnunet
+amos_0150,L,AMOS22,native,115.025,181.801,True,False,True,11.5 cm,[],native,113.411,184.062,True,False,True,11.3 cm,[],nnunet
+amos_0174,R,AMOS22,contrast,121.057,179.845,True,False,True,12.1 cm,[],contrast,120.933,180.632,True,False,True,12.1 cm,[],nnunet
+amos_0174,L,AMOS22,contrast,119.329,178.567,True,False,True,11.9 cm,[],contrast,119.79,179.744,True,False,True,12.0 cm,[],nnunet
+amos_0177,R,AMOS22,contrast,106.737,120.382,True,False,True,10.7 cm,[],contrast,105.973,118.226,True,False,True,10.6 cm,[],nnunet
+amos_0177,L,AMOS22,contrast,105.616,114.202,True,False,True,10.6 cm,[],contrast,105.625,114.263,True,False,True,10.6 cm,[],nnunet
+amos_0181,R,AMOS22,contrast,108.001,127.425,True,False,True,10.8 cm,[],contrast,108.126,127.305,True,False,True,10.8 cm,[],nnunet
+amos_0181,L,AMOS22,contrast,114.074,137.894,True,False,True,11.4 cm,[],contrast,114.261,136.252,True,False,True,11.4 cm,[],nnunet
+amos_0184,R,AMOS22,contrast,107.739,137.104,True,False,True,10.8 cm,[],contrast,107.677,138.054,True,False,True,10.8 cm,[],nnunet
+amos_0184,L,AMOS22,contrast,113.253,152.701,True,False,True,11.3 cm,[],contrast,113.795,153.135,True,False,True,11.4 cm,[],nnunet
+amos_0197,R,AMOS22,contrast,125.927,166.254,True,False,True,12.6 cm,[],contrast,125.924,163.08,True,False,True,12.6 cm,[],nnunet
+amos_0197,L,AMOS22,contrast,123.369,167.458,True,False,True,12.3 cm,[],contrast,123.389,166.706,True,False,True,12.3 cm,[],nnunet
+amos_0212,R,AMOS22,native,110.06,127.754,True,False,True,11.0 cm,[],native,112.437,130.722,True,False,True,11.2 cm,[],nnunet
+amos_0212,L,AMOS22,native,110.952,129.583,True,False,True,11.1 cm,[],native,110.356,126.622,True,False,True,11.0 cm,[],nnunet
+amos_0235,R,AMOS22,contrast,118.002,160.762,True,False,True,11.8 cm,[],contrast,118.155,160.107,True,False,True,11.8 cm,[],nnunet
+amos_0235,L,AMOS22,contrast,114.223,143.351,True,False,True,11.4 cm,[],contrast,115.471,142.443,True,False,True,11.5 cm,[],nnunet
+amos_0245,R,AMOS22,native,98.429,92.856,True,False,True,9.8 cm,[],native,99.736,94.15,True,False,True,10.0 cm,[],nnunet
+amos_0245,L,AMOS22,native,94.587,92.724,True,False,True,9.5 cm,[],native,95.276,87.675,True,False,True,9.5 cm,[],nnunet
+amos_0255,R,AMOS22,contrast,114.292,150.095,True,False,True,11.4 cm,[],contrast,113.517,149.907,True,False,True,11.4 cm,[],nnunet
+amos_0255,L,AMOS22,contrast,112.39,147.445,True,False,True,11.2 cm,[],contrast,111.323,145.962,True,False,True,11.1 cm,[],nnunet
+amos_0272,R,AMOS22,contrast,110.699,134.401,True,False,True,11.1 cm,[],contrast,110.699,134.886,True,False,True,11.1 cm,[],nnunet
+amos_0272,L,AMOS22,contrast,104.922,137.986,True,False,True,10.5 cm,['1.3 cm'],contrast,104.43,137.554,True,False,True,10.4 cm,['1.3 cm'],nnunet
+amos_0292,R,AMOS22,native,115.339,125.562,True,False,True,11.5 cm,[],native,117.286,126.607,True,False,True,11.7 cm,[],nnunet
+amos_0292,L,AMOS22,native,107.146,136.47,True,False,True,10.7 cm,[],native,106.911,134.475,True,False,True,10.7 cm,[],nnunet
+amos_0294,R,AMOS22,contrast,111.773,212.695,True,False,True,11.2 cm,[],contrast,110.623,208.008,True,False,True,11.1 cm,[],nnunet
+amos_0294,L,AMOS22,contrast,114.018,229.048,True,False,True,11.4 cm,['2.0 cm'],contrast,113.605,226.065,True,False,True,11.4 cm,['2.0 cm'],nnunet
+amos_0296,R,AMOS22,native,92.955,77.214,True,False,True,9.3 cm,[],native,92.739,80.654,True,False,True,9.3 cm,[],nnunet
+amos_0296,L,AMOS22,native,85.034,62.054,True,False,True,8.5 cm,[],native,82.836,60.288,True,False,True,8.3 cm,[],nnunet
+amos_0297,R,AMOS22,contrast,122.107,198.036,True,False,True,12.2 cm,[],contrast,120.993,195.509,True,False,True,12.1 cm,[],nnunet
+amos_0297,L,AMOS22,contrast,119.413,191.739,True,False,True,11.9 cm,[],contrast,118.223,187.822,True,False,True,11.8 cm,[],nnunet
+amos_0311,R,AMOS22,contrast,91.093,103.602,True,False,True,9.1 cm,[],contrast,90.191,103.27,True,False,True,9.0 cm,[],nnunet
+amos_0311,L,AMOS22,contrast,98.965,122.344,True,False,True,9.9 cm,[],contrast,98.932,120.709,True,False,True,9.9 cm,[],nnunet
+amos_0317,R,AMOS22,contrast,110.638,125.821,True,False,True,11.1 cm,[],contrast,109.149,125.074,True,False,True,10.9 cm,[],nnunet
+amos_0317,L,AMOS22,contrast,104.02,117.353,True,False,True,10.4 cm,[],contrast,100.539,114.571,True,False,True,10.1 cm,[],nnunet
+amos_0325,R,AMOS22,native,113.298,134.498,True,False,True,11.3 cm,[],native,113.213,135.551,True,False,True,11.3 cm,[],nnunet
+amos_0325,L,AMOS22,native,122.451,161.016,True,False,True,12.2 cm,[],native,123.265,160.79,True,False,True,12.3 cm,[],nnunet
+amos_0339,R,AMOS22,native,106.405,133.07,True,False,True,10.6 cm,[],native,105.945,138.54,True,False,True,10.6 cm,[],nnunet
+amos_0339,L,AMOS22,native,110.97,170.277,True,False,True,11.1 cm,[],native,110.586,169.342,True,False,True,11.1 cm,[],nnunet
+amos_0341,R,AMOS22,contrast,115.912,130.919,True,False,True,11.6 cm,[],contrast,116.235,132.64,True,False,True,11.6 cm,[],nnunet
+amos_0341,L,AMOS22,contrast,111.906,143.012,True,False,True,11.2 cm,[],contrast,112.026,142.04,True,False,True,11.2 cm,[],nnunet
+amos_0352,R,AMOS22,contrast,128.701,170.436,True,False,True,12.9 cm,[],contrast,125.107,166.549,True,False,True,12.5 cm,[],nnunet
+amos_0352,L,AMOS22,contrast,135.552,171.282,True,False,True,13.6 cm,[],contrast,135.459,171.413,True,False,True,13.5 cm,[],nnunet
+amos_0358,R,AMOS22,native,126.365,169.307,True,False,True,12.6 cm,[],native,127.115,182.178,True,False,True,12.7 cm,[],nnunet
+amos_0358,L,AMOS22,native,125.278,152.044,True,False,True,12.5 cm,[],native,124.576,156.334,True,False,True,12.5 cm,[],nnunet
+amos_0365,R,AMOS22,native,109.378,138.443,True,False,True,10.9 cm,[],native,107.767,138.776,True,False,True,10.8 cm,[],nnunet
+amos_0365,L,AMOS22,native,102.979,134.014,True,False,True,10.3 cm,[],native,102.637,130.301,True,False,True,10.3 cm,[],nnunet
+amos_0373,R,AMOS22,native,86.604,86.569,True,False,True,8.7 cm,[],native,87.581,89.444,True,False,True,8.8 cm,[],nnunet
+amos_0373,L,AMOS22,native,88.49,101.831,True,False,True,8.8 cm,[],native,89.028,100.858,True,False,True,8.9 cm,[],nnunet
+amos_0390,R,AMOS22,native,100.618,133.786,True,False,True,10.1 cm,[],native,101.903,135.382,True,False,True,10.2 cm,[],nnunet
+amos_0390,L,AMOS22,native,106.028,141.899,True,False,True,10.6 cm,[],native,107.722,143.33,True,False,True,10.8 cm,[],nnunet
+amos_0404,R,AMOS22,native,117.264,151.501,True,False,True,11.7 cm,[],native,117.278,154.279,True,False,True,11.7 cm,[],nnunet
+amos_0404,L,AMOS22,native,123.94,179.638,True,False,True,12.4 cm,[],native,125.074,178.843,True,False,True,12.5 cm,[],nnunet
+amos_0410,R,AMOS22,native,119.872,303.946,True,False,True,12.0 cm,[],native,127.615,309.43,True,False,True,12.8 cm,[],nnunet
+amos_0410,L,AMOS22,native,129.501,329.624,True,False,True,13.0 cm,[],native,130.283,331.818,True,False,True,13.0 cm,[],nnunet
+case_00002,R,KiTS23,contrast,124.209,275.797,True,False,True,12.4 cm,['5.6 cm'],contrast,125.298,279.444,True,False,True,12.5 cm,['5.6 cm'],nnunet
+case_00002,L,KiTS23,contrast,126.481,286.817,True,False,True,12.6 cm,['4.4 cm'],contrast,124.221,289.673,True,False,True,12.4 cm,['2.1 cm'],nnunet
+case_00004,R,KiTS23,indeterminate,119.203,198.25,True,False,True,11.9 cm,[],indeterminate,119.202,198.723,True,False,True,11.9 cm,[],nnunet
+case_00004,L,KiTS23,indeterminate,128.414,251.965,True,False,True,12.8 cm,[],indeterminate,128.185,250.862,True,False,True,12.8 cm,[],nnunet
+case_00013,R,KiTS23,contrast,112.866,167.074,True,False,True,11.3 cm,[],contrast,111.295,168.159,True,False,True,11.1 cm,[],nnunet
+case_00013,L,KiTS23,contrast,114.244,136.052,True,False,True,11.4 cm,[],contrast,112.691,140.063,True,False,True,11.3 cm,[],nnunet
+case_00014,R,KiTS23,contrast,124.167,176.146,True,False,True,12.4 cm,[],contrast,123.947,188.33,True,False,True,12.4 cm,[],nnunet
+case_00014,L,KiTS23,contrast,114.632,142.672,True,False,True,11.5 cm,[],contrast,112.045,147.186,True,False,True,11.2 cm,[],nnunet
+case_00019,R,KiTS23,contrast,125.353,246.589,True,False,True,12.5 cm,[],contrast,125.299,245.709,True,False,True,12.5 cm,[],nnunet
+case_00019,L,KiTS23,contrast,144.962,260.999,True,False,True,14.5 cm,[],contrast,142.813,259.479,True,False,True,14.3 cm,[],nnunet
+case_00023,R,KiTS23,contrast,127.705,248.682,True,False,True,12.8 cm,[],contrast,127.82,253.732,True,False,True,12.8 cm,[],nnunet
+case_00023,L,KiTS23,contrast,148.108,280.84,True,False,True,14.8 cm,[],contrast,148.094,285.67,True,False,True,14.8 cm,[],nnunet
+case_00025,R,KiTS23,contrast,124.607,211.211,True,False,True,12.5 cm,[],contrast,121.409,212.99,True,False,True,12.1 cm,[],nnunet
+case_00025,L,KiTS23,contrast,163.164,698.717,True,True,False,,[],contrast,163.011,694.458,True,True,False,,[],nnunet
+case_00026,R,KiTS23,contrast,157.672,615.825,True,True,False,,[],contrast,156.389,605.343,True,True,False,,[],nnunet
+case_00026,L,KiTS23,contrast,139.761,321.287,True,False,True,14.0 cm,[],contrast,138.436,309.412,True,False,True,13.8 cm,[],nnunet
+case_00036,R,KiTS23,contrast,131.481,260.457,True,False,True,13.1 cm,[],contrast,128.497,264.747,True,False,True,12.8 cm,[],nnunet
+case_00036,L,KiTS23,contrast,145.579,394.898,True,False,True,14.6 cm,[],contrast,139.387,382.137,True,False,True,13.9 cm,[],nnunet
+case_00045,R,KiTS23,contrast,103.951,119.447,True,False,True,10.4 cm,['3.4 cm'],contrast,104.32,125.087,True,False,True,10.4 cm,['3.5 cm'],nnunet
+case_00045,L,KiTS23,contrast,100.495,148.519,True,False,True,10.0 cm,[],contrast,100.498,157.448,True,False,True,10.0 cm,[],nnunet
+case_00046,R,KiTS23,contrast,136.262,205.902,True,False,True,13.6 cm,[],contrast,133.624,209.87,True,False,True,13.4 cm,[],nnunet
+case_00046,L,KiTS23,contrast,140.378,261.6,True,False,True,14.0 cm,['5.2 cm'],contrast,140.11,263.309,True,False,True,14.0 cm,['5.2 cm'],nnunet
+case_00049,R,KiTS23,contrast,113.367,187.85,True,False,True,11.3 cm,[],contrast,110.056,182.912,True,False,True,11.0 cm,[],nnunet
+case_00049,L,KiTS23,contrast,118.499,230.483,True,False,True,11.8 cm,[],contrast,117.132,223.488,True,False,True,11.7 cm,[],nnunet
+case_00051,R,KiTS23,contrast,126.989,257.675,True,False,True,12.7 cm,['2.4 cm'],contrast,124.763,253.349,True,False,True,12.5 cm,['2.1 cm'],nnunet
+case_00051,L,KiTS23,contrast,128.922,213.982,True,False,True,12.9 cm,[],contrast,128.319,213.5,True,False,True,12.8 cm,[],nnunet
+case_00053,R,KiTS23,contrast,96.588,142.0,True,False,True,9.7 cm,[],contrast,93.325,140.076,True,False,True,9.3 cm,[],nnunet
+case_00053,L,KiTS23,contrast,101.584,189.735,True,False,True,10.2 cm,['4.0 cm'],contrast,100.508,188.887,True,False,True,10.1 cm,['4.0 cm'],nnunet
+case_00056,R,KiTS23,contrast,192.374,998.553,True,True,False,,[],contrast,192.656,1007.62,True,True,False,,[],nnunet
+case_00056,L,KiTS23,contrast,150.607,296.231,True,False,True,15.1 cm,[],contrast,150.584,309.409,True,False,True,15.1 cm,[],nnunet
+case_00069,R,KiTS23,contrast,132.528,300.93,True,False,True,13.3 cm,['3.9 cm'],contrast,132.084,313.147,True,False,True,13.2 cm,['3.9 cm'],nnunet
+case_00069,L,KiTS23,contrast,138.075,323.753,True,False,True,13.8 cm,"['3.2 cm', '5.9 cm']",contrast,138.929,340.435,True,False,True,13.9 cm,"['3.3 cm', '5.9 cm']",nnunet
+case_00074,R,KiTS23,contrast,127.869,177.712,True,False,True,12.8 cm,[],contrast,128.005,191.737,True,False,True,12.8 cm,[],nnunet
+case_00074,L,KiTS23,contrast,129.296,179.293,True,False,True,12.9 cm,[],contrast,129.593,153.886,True,False,True,13.0 cm,['2.8 cm'],nnunet
+case_00078,R,KiTS23,contrast,137.66,340.784,True,False,True,13.8 cm,[],contrast,136.161,337.119,True,False,True,13.6 cm,[],nnunet
+case_00078,L,KiTS23,contrast,170.667,985.755,True,True,False,,[],contrast,171.119,1046.755,True,True,False,,[],nnunet
+case_00081,R,KiTS23,contrast,147.02,298.999,True,False,True,14.7 cm,[],contrast,145.097,295.714,True,False,True,14.5 cm,[],nnunet
+case_00081,L,KiTS23,contrast,126.432,262.919,True,False,True,12.6 cm,[],contrast,127.295,259.024,True,False,True,12.7 cm,[],nnunet
+case_00084,R,KiTS23,contrast,157.108,408.102,True,False,True,15.7 cm,[],contrast,155.072,426.605,True,False,True,15.5 cm,[],nnunet
+case_00084,L,KiTS23,contrast,176.193,360.447,True,False,True,17.6 cm,"['2.2 cm', '5.2 cm']",contrast,175.336,394.262,True,False,True,17.5 cm,"['2.2 cm', '5.2 cm']",nnunet
+case_00089,R,KiTS23,contrast,116.467,235.16,True,False,True,11.6 cm,[],contrast,116.489,238.583,True,False,True,11.6 cm,[],nnunet
+case_00089,L,KiTS23,contrast,118.369,303.184,True,False,True,11.8 cm,[],contrast,118.197,306.182,True,False,True,11.8 cm,[],nnunet
+case_00094,R,KiTS23,contrast,142.399,319.36,True,False,True,14.2 cm,['2.5 cm'],contrast,142.316,307.206,True,False,True,14.2 cm,['2.4 cm'],nnunet
+case_00094,L,KiTS23,contrast,137.546,304.534,True,False,True,13.8 cm,[],contrast,137.632,295.427,True,False,True,13.8 cm,[],nnunet
+case_00105,R,KiTS23,contrast,136.334,217.13,True,False,True,13.6 cm,['4.3 cm'],contrast,135.152,213.303,True,False,True,13.5 cm,['4.3 cm'],nnunet
+case_00105,L,KiTS23,contrast,123.265,148.51,True,False,True,12.3 cm,[],contrast,122.213,147.005,True,False,True,12.2 cm,[],nnunet
+case_00117,R,KiTS23,contrast,127.093,284.85,True,False,True,12.7 cm,[],contrast,126.503,277.75,True,False,True,12.7 cm,[],nnunet
+case_00117,L,KiTS23,contrast,152.651,359.786,True,False,True,15.3 cm,"['1.7 cm', '5.9 cm']",contrast,152.325,354.496,True,False,True,15.2 cm,"['1.7 cm', '5.9 cm']",nnunet
+case_00126,R,KiTS23,contrast,142.783,400.26,True,False,True,14.3 cm,[],contrast,140.429,399.608,True,False,True,14.0 cm,[],nnunet
+case_00126,L,KiTS23,contrast,154.156,365.669,True,False,True,15.4 cm,[],contrast,154.526,370.982,True,False,True,15.5 cm,[],nnunet
+case_00153,R,KiTS23,contrast,132.345,248.274,True,False,True,13.2 cm,[],contrast,132.345,247.397,True,False,True,13.2 cm,[],nnunet
+case_00153,L,KiTS23,contrast,131.879,223.075,True,False,True,13.2 cm,[],contrast,131.89,225.819,True,False,True,13.2 cm,[],nnunet
+case_00173,R,KiTS23,contrast,124.645,181.257,True,False,True,12.5 cm,[],contrast,124.584,192.83,True,False,True,12.5 cm,[],nnunet
+case_00173,L,KiTS23,contrast,126.887,209.674,True,False,True,12.7 cm,[],contrast,126.91,212.877,True,False,True,12.7 cm,[],nnunet
+case_00176,R,KiTS23,indeterminate,127.351,295.444,True,False,True,12.7 cm,[],indeterminate,127.871,304.332,True,False,True,12.8 cm,[],nnunet
+case_00176,L,KiTS23,indeterminate,123.006,301.018,True,False,True,12.3 cm,[],indeterminate,123.141,310.359,True,False,True,12.3 cm,[],nnunet
+case_00193,R,KiTS23,contrast,105.054,138.847,True,False,True,10.5 cm,['4.1 cm'],contrast,104.477,137.443,True,False,True,10.4 cm,['4.1 cm'],nnunet
+case_00193,L,KiTS23,contrast,104.548,126.152,True,False,True,10.5 cm,[],contrast,104.111,125.604,True,False,True,10.4 cm,[],nnunet
+case_00196,R,KiTS23,contrast,118.535,240.924,True,False,True,11.9 cm,[],contrast,118.357,232.566,True,False,True,11.8 cm,[],nnunet
+case_00196,L,KiTS23,contrast,120.549,254.148,True,False,True,12.1 cm,['4.7 cm'],contrast,119.863,255.207,True,False,True,12.0 cm,['4.7 cm'],nnunet
+case_00201,R,KiTS23,contrast,136.152,296.733,True,False,True,13.6 cm,[],contrast,135.663,300.813,True,False,True,13.6 cm,[],nnunet
+case_00201,L,KiTS23,contrast,138.037,304.903,True,False,True,13.8 cm,[],contrast,138.565,301.93,True,False,True,13.9 cm,[],nnunet
+case_00222,R,KiTS23,contrast,130.842,307.373,True,False,True,13.1 cm,[],contrast,130.795,311.892,True,False,True,13.1 cm,[],nnunet
+case_00222,L,KiTS23,contrast,137.732,387.113,True,False,True,13.8 cm,[],contrast,136.684,392.5,True,False,True,13.7 cm,[],nnunet
+case_00223,R,KiTS23,contrast,126.881,202.153,True,False,True,12.7 cm,[],contrast,127.462,202.291,True,False,True,12.7 cm,[],nnunet
+case_00223,L,KiTS23,contrast,182.773,970.378,True,True,False,,[],contrast,182.493,979.888,True,True,False,,[],nnunet
+case_00253,R,KiTS23,contrast,121.744,233.001,True,False,True,12.2 cm,[],contrast,121.12,228.888,True,False,True,12.1 cm,[],nnunet
+case_00253,L,KiTS23,contrast,117.999,194.284,True,False,True,11.8 cm,[],contrast,117.252,192.652,True,False,True,11.7 cm,[],nnunet
+case_00261,R,KiTS23,contrast,111.758,163.407,True,False,True,11.2 cm,[],contrast,111.479,171.19,True,False,True,11.1 cm,[],nnunet
+case_00261,L,KiTS23,contrast,125.738,237.05,True,False,True,12.6 cm,[],contrast,125.57,236.373,True,False,True,12.6 cm,[],nnunet
+case_00270,R,KiTS23,contrast,123.474,294.014,True,False,True,12.3 cm,[],contrast,122.043,294.803,True,False,True,12.2 cm,[],nnunet
+case_00270,L,KiTS23,contrast,135.853,239.404,True,False,True,13.6 cm,['3.1 cm'],contrast,135.854,244.284,True,False,True,13.6 cm,['3.0 cm'],nnunet
+case_00277,R,KiTS23,contrast,91.009,93.561,True,False,True,9.1 cm,[],contrast,87.697,97.18,True,False,True,8.8 cm,[],nnunet
+case_00277,L,KiTS23,contrast,109.235,157.049,True,False,True,10.9 cm,[],contrast,107.577,156.473,True,False,True,10.8 cm,[],nnunet
+case_00283,R,KiTS23,contrast,120.897,230.324,True,False,True,12.1 cm,[],contrast,121.192,225.719,True,False,True,12.1 cm,[],nnunet
+case_00283,L,KiTS23,contrast,119.966,323.307,True,False,True,12.0 cm,['3.6 cm'],contrast,118.567,317.621,True,False,True,11.9 cm,['3.6 cm'],nnunet
+case_00284,R,KiTS23,contrast,114.68,258.939,True,False,True,11.5 cm,['1.3 cm'],contrast,114.687,258.207,True,False,True,11.5 cm,[],nnunet
+case_00284,L,KiTS23,contrast,117.947,193.383,True,False,True,11.8 cm,[],contrast,110.881,292.084,True,False,True,11.1 cm,[],nnunet
+case_00285,R,KiTS23,contrast,118.425,181.155,True,False,True,11.8 cm,[],contrast,118.002,179.396,True,False,True,11.8 cm,[],nnunet
+case_00285,L,KiTS23,contrast,117.397,190.466,True,False,True,11.7 cm,[],contrast,117.208,190.59,True,False,True,11.7 cm,[],nnunet
+case_00288,R,KiTS23,contrast,106.977,133.301,True,False,True,10.7 cm,[],contrast,107.355,136.342,True,False,True,10.7 cm,[],nnunet
+case_00288,L,KiTS23,contrast,115.968,291.141,True,False,True,11.6 cm,['5.9 cm'],contrast,114.949,286.457,True,False,True,11.5 cm,['5.8 cm'],nnunet
+case_00289,R,KiTS23,contrast,114.828,181.929,True,False,True,11.5 cm,[],contrast,115.389,180.799,True,False,True,11.5 cm,[],nnunet
+case_00289,L,KiTS23,contrast,122.217,248.026,True,False,True,12.2 cm,"['2.8 cm', '5.0 cm']",contrast,122.61,249.138,True,False,True,12.3 cm,"['2.8 cm', '4.9 cm']",nnunet
+case_00290,R,KiTS23,contrast,115.212,198.978,True,False,True,11.5 cm,['2.6 cm'],contrast,115.547,198.179,True,False,True,11.6 cm,['2.4 cm'],nnunet
+case_00290,L,KiTS23,contrast,112.421,167.593,True,False,True,11.2 cm,[],contrast,114.289,168.031,True,False,True,11.4 cm,[],nnunet
+case_00292,R,KiTS23,indeterminate,128.097,329.957,True,False,True,12.8 cm,[],indeterminate,128.215,330.901,True,False,True,12.8 cm,[],nnunet
+case_00292,L,KiTS23,indeterminate,182.118,1578.113,True,True,False,,[],indeterminate,176.296,1578.022,True,True,False,,[],nnunet
+case_00296,R,KiTS23,contrast,109.313,147.263,True,False,True,10.9 cm,[],contrast,108.951,144.875,True,False,True,10.9 cm,[],nnunet
+case_00296,L,KiTS23,contrast,110.029,140.329,True,False,True,11.0 cm,[],contrast,107.11,135.729,True,False,True,10.7 cm,[],nnunet
+case_00401,R,KiTS23,indeterminate,149.669,332.522,True,False,True,15.0 cm,[],indeterminate,149.208,348.086,True,False,True,14.9 cm,[],nnunet
+case_00401,L,KiTS23,indeterminate,147.944,328.96,True,False,True,14.8 cm,[],indeterminate,148.21,345.116,True,False,True,14.8 cm,[],nnunet
+case_00418,R,KiTS23,contrast,167.522,811.745,True,True,False,,[],contrast,167.975,815.627,True,True,False,,[],nnunet
+case_00418,L,KiTS23,contrast,157.488,385.369,True,False,True,15.7 cm,[],contrast,157.135,389.096,True,False,True,15.7 cm,['2.1 cm'],nnunet
+case_00434,R,KiTS23,contrast,119.891,212.15,True,False,True,12.0 cm,[],contrast,119.343,209.806,True,False,True,11.9 cm,[],nnunet
+case_00434,L,KiTS23,contrast,132.947,235.092,True,False,True,13.3 cm,[],contrast,129.604,236.234,True,False,True,13.0 cm,[],nnunet
+case_00437,R,KiTS23,contrast,83.88,134.058,True,False,True,8.4 cm,[],contrast,83.672,141.311,True,False,True,8.4 cm,[],nnunet
+case_00437,L,KiTS23,contrast,142.412,283.789,True,False,True,14.2 cm,[],contrast,141.553,286.673,True,False,True,14.2 cm,[],nnunet
+case_00441,R,KiTS23,contrast,97.345,128.578,True,False,True,9.7 cm,[],contrast,96.132,126.236,True,False,True,9.6 cm,[],nnunet
+case_00441,L,KiTS23,contrast,112.001,126.204,True,False,True,11.2 cm,[],contrast,107.379,124.995,True,False,True,10.7 cm,[],nnunet
+case_00442,R,KiTS23,contrast,135.146,246.747,True,False,True,13.5 cm,[],contrast,134.524,246.294,True,False,True,13.5 cm,[],nnunet
+case_00442,L,KiTS23,contrast,157.558,339.759,True,False,True,15.8 cm,['4.7 cm'],contrast,156.751,335.748,True,False,True,15.7 cm,['4.8 cm'],nnunet
+case_00448,R,KiTS23,contrast,135.577,279.005,True,False,True,13.6 cm,['4.8 cm'],contrast,135.424,273.126,True,False,True,13.5 cm,['4.8 cm'],nnunet
+case_00448,L,KiTS23,contrast,120.533,221.288,True,False,True,12.1 cm,[],contrast,121.747,215.4,True,False,True,12.2 cm,[],nnunet
+case_00455,R,KiTS23,contrast,116.371,200.342,True,False,True,11.6 cm,[],contrast,116.058,197.686,True,False,True,11.6 cm,[],nnunet
+case_00455,L,KiTS23,contrast,121.586,244.674,True,False,True,12.2 cm,['5.0 cm'],contrast,121.446,244.921,True,False,True,12.1 cm,['5.1 cm'],nnunet
+case_00458,R,KiTS23,contrast,110.227,168.08,True,False,True,11.0 cm,[],contrast,110.233,166.414,True,False,True,11.0 cm,[],nnunet
+case_00458,L,KiTS23,contrast,126.22,305.089,True,False,True,12.6 cm,[],contrast,125.366,324.814,True,False,True,12.5 cm,[],nnunet
+case_00463,R,KiTS23,contrast,101.831,160.688,True,False,True,10.2 cm,[],contrast,103.887,162.034,True,False,True,10.4 cm,[],nnunet
+case_00463,L,KiTS23,contrast,118.033,199.794,True,False,True,11.8 cm,[],contrast,118.555,198.438,True,False,True,11.9 cm,[],nnunet
+case_00464,R,KiTS23,contrast,119.661,189.607,True,False,True,12.0 cm,[],contrast,119.887,188.923,True,False,True,12.0 cm,[],nnunet
+case_00464,L,KiTS23,contrast,126.301,219.048,True,False,True,12.6 cm,[],contrast,126.282,218.659,True,False,True,12.6 cm,[],nnunet
+case_00465,R,KiTS23,contrast,162.055,355.706,True,False,True,16.2 cm,[],contrast,154.401,355.517,True,False,True,15.4 cm,[],nnunet
+case_00465,L,KiTS23,contrast,191.048,1008.236,True,True,False,,[],contrast,188.684,1016.646,True,True,False,,[],nnunet
+case_00481,R,KiTS23,contrast,127.224,238.228,True,False,True,12.7 cm,[],contrast,125.244,231.294,True,False,True,12.5 cm,[],nnunet
+case_00481,L,KiTS23,contrast,169.736,776.329,True,True,False,,[],contrast,172.219,755.168,True,True,False,,[],nnunet
+case_00495,R,KiTS23,contrast,169.052,403.312,True,False,True,16.9 cm,[],contrast,166.584,397.355,True,False,True,16.7 cm,[],nnunet
+case_00495,L,KiTS23,contrast,150.409,318.372,True,False,True,15.0 cm,[],contrast,148.714,311.777,True,False,True,14.9 cm,[],nnunet
+case_00511,R,KiTS23,contrast,139.486,235.751,True,False,True,13.9 cm,[],contrast,139.494,232.547,True,False,True,13.9 cm,[],nnunet
+case_00511,L,KiTS23,contrast,137.768,268.865,True,False,True,13.8 cm,[],contrast,137.77,266.159,True,False,True,13.8 cm,[],nnunet
+case_00523,R,KiTS23,contrast,94.561,119.276,True,False,True,9.5 cm,['1.9 cm'],contrast,94.711,119.588,True,False,True,9.5 cm,['2.1 cm'],nnunet
+case_00523,L,KiTS23,contrast,161.82,652.721,True,True,False,,[],contrast,153.55,633.134,True,True,False,,[],nnunet
+case_00524,R,KiTS23,contrast,125.879,253.004,True,False,True,12.6 cm,[],contrast,125.542,262.598,True,False,True,12.6 cm,[],nnunet
+case_00524,L,KiTS23,contrast,126.681,211.862,True,False,True,12.7 cm,[],contrast,126.576,214.879,True,False,True,12.7 cm,[],nnunet
+case_00529,R,KiTS23,contrast,103.089,153.563,True,False,True,10.3 cm,[],contrast,102.794,153.195,True,False,True,10.3 cm,[],nnunet
+case_00529,L,KiTS23,contrast,107.755,188.723,True,False,True,10.8 cm,[],contrast,106.144,188.861,True,False,True,10.6 cm,[],nnunet
+case_00535,R,KiTS23,contrast,127.254,260.026,True,False,True,12.7 cm,['5.3 cm'],contrast,129.896,256.831,True,False,True,13.0 cm,['5.3 cm'],nnunet
+case_00535,L,KiTS23,contrast,130.468,219.202,True,False,True,13.0 cm,[],contrast,130.906,215.629,True,False,True,13.1 cm,[],nnunet
+case_00539,R,KiTS23,contrast,169.077,401.717,True,False,True,16.9 cm,[],contrast,168.863,391.708,True,False,True,16.9 cm,[],nnunet
+case_00539,L,KiTS23,contrast,183.301,721.656,True,True,False,,[],contrast,184.44,733.387,True,True,False,,[],nnunet
+case_00544,R,KiTS23,contrast,126.886,217.475,True,False,True,12.7 cm,[],contrast,125.791,213.378,True,False,True,12.6 cm,[],nnunet
+case_00544,L,KiTS23,contrast,151.088,234.688,True,False,True,15.1 cm,"['2.3 cm', '2.6 cm', '2.8 cm']",contrast,150.114,227.357,True,False,True,15.0 cm,"['2.0 cm', '2.6 cm', '2.7 cm']",nnunet
+case_00545,R,KiTS23,contrast,141.09,286.296,True,False,True,14.1 cm,[],contrast,139.427,275.271,True,False,True,13.9 cm,[],nnunet
+case_00545,L,KiTS23,contrast,198.024,950.736,True,True,False,,[],contrast,195.917,923.948,True,True,False,,[],nnunet
+case_00546,R,KiTS23,contrast,136.948,302.858,True,False,True,13.7 cm,[],contrast,134.937,291.367,True,False,True,13.5 cm,[],nnunet
+case_00546,L,KiTS23,contrast,124.992,240.903,True,False,True,12.5 cm,[],contrast,124.742,228.641,True,False,True,12.5 cm,[],nnunet
+case_00560,R,KiTS23,contrast,73.534,62.877,True,False,True,7.4 cm,[],contrast,72.54,59.415,True,False,True,7.3 cm,[],nnunet
+case_00560,L,KiTS23,contrast,112.949,170.797,True,False,True,11.3 cm,[],contrast,110.582,154.703,True,False,True,11.1 cm,[],nnunet
+case_00562,R,KiTS23,contrast,114.651,206.396,True,False,True,11.5 cm,[],contrast,115.05,200.18,True,False,True,11.5 cm,['2.0 cm'],nnunet
+case_00562,L,KiTS23,contrast,123.669,192.681,True,False,True,12.4 cm,[],contrast,124.274,190.458,True,False,True,12.4 cm,[],nnunet
+case_00570,R,KiTS23,contrast,131.071,198.846,True,False,True,13.1 cm,[],contrast,123.676,195.734,True,False,True,12.4 cm,[],nnunet
+case_00570,L,KiTS23,contrast,129.996,232.292,True,False,True,13.0 cm,[],contrast,128.261,232.434,True,False,True,12.8 cm,[],nnunet
+case_00585,R,KiTS23,contrast,123.553,197.168,True,False,True,12.4 cm,[],contrast,124.275,210.369,True,False,True,12.4 cm,[],nnunet
+case_00585,L,KiTS23,contrast,121.66,195.317,True,False,True,12.2 cm,[],contrast,125.019,204.755,True,False,True,12.5 cm,[],nnunet
+case_00586,R,KiTS23,contrast,121.867,181.091,True,False,True,12.2 cm,[],contrast,120.901,187.436,True,False,True,12.1 cm,[],nnunet
+case_00586,L,KiTS23,contrast,157.921,486.725,True,True,False,,[],contrast,157.99,510.192,True,True,False,,[],nnunet
+amos_0001,R,AMOS22,native,111.787,150.834,True,False,True,11.2 cm,[],native,108.866,147.941,True,False,True,10.9 cm,[],ts
+amos_0001,L,AMOS22,native,119.075,166.699,True,False,True,11.9 cm,[],native,118.847,160.423,True,False,True,11.9 cm,[],ts
+amos_0009,R,AMOS22,contrast,115.437,146.582,True,False,True,11.5 cm,[],contrast,112.077,141.867,True,False,True,11.2 cm,[],ts
+amos_0009,L,AMOS22,contrast,121.407,177.7,True,False,True,12.1 cm,[],contrast,118.581,174.294,True,False,True,11.9 cm,[],ts
+amos_0027,R,AMOS22,contrast,97.918,105.76,True,False,True,9.8 cm,[],contrast,97.558,104.959,True,False,True,9.8 cm,[],ts
+amos_0027,L,AMOS22,contrast,100.305,117.024,True,False,True,10.0 cm,[],contrast,99.888,116.272,True,False,True,10.0 cm,[],ts
+amos_0032,R,AMOS22,contrast,114.999,169.455,True,False,True,11.5 cm,[],contrast,112.054,165.442,True,False,True,11.2 cm,[],ts
+amos_0032,L,AMOS22,contrast,126.462,179.041,True,False,True,12.6 cm,[],contrast,125.838,178.057,True,False,True,12.6 cm,[],ts
+amos_0034,R,AMOS22,contrast,106.715,154.125,True,False,True,10.7 cm,[],contrast,105.778,147.549,True,False,True,10.6 cm,[],ts
+amos_0034,L,AMOS22,contrast,121.533,149.264,True,False,True,12.2 cm,[],contrast,122.517,146.469,True,False,True,12.3 cm,[],ts
+amos_0051,R,AMOS22,native,109.976,119.92,True,False,True,11.0 cm,[],native,100.256,95.289,True,False,True,10.0 cm,[],ts
+amos_0051,L,AMOS22,native,122.571,147.771,True,False,True,12.3 cm,[],native,118.822,125.905,True,False,True,11.9 cm,[],ts
+amos_0052,R,AMOS22,native,105.848,94.943,True,False,True,10.6 cm,[],native,104.358,89.734,True,False,True,10.4 cm,[],ts
+amos_0052,L,AMOS22,native,108.061,90.901,True,False,True,10.8 cm,[],native,108.933,93.511,True,False,True,10.9 cm,[],ts
+amos_0056,R,AMOS22,native,110.738,150.319,True,False,True,11.1 cm,[],native,108.412,155.516,True,False,True,10.8 cm,[],ts
+amos_0056,L,AMOS22,native,115.434,149.097,True,False,True,11.5 cm,[],native,115.798,154.239,True,False,True,11.6 cm,[],ts
+amos_0060,R,AMOS22,native,114.481,130.36,True,False,True,11.4 cm,[],native,113.471,132.139,True,False,True,11.3 cm,[],ts
+amos_0060,L,AMOS22,native,120.86,150.023,True,False,True,12.1 cm,[],native,120.781,150.001,True,False,True,12.1 cm,[],ts
+amos_0067,R,AMOS22,contrast,99.506,143.38,True,False,True,10.0 cm,[],contrast,99.558,144.313,True,False,True,10.0 cm,[],ts
+amos_0067,L,AMOS22,contrast,103.754,137.593,True,False,True,10.4 cm,[],contrast,103.502,136.816,True,False,True,10.4 cm,[],ts
+amos_0071,R,AMOS22,contrast,121.07,157.643,True,False,True,12.1 cm,[],contrast,119.253,153.881,True,False,True,11.9 cm,[],ts
+amos_0071,L,AMOS22,contrast,119.532,157.106,True,False,True,12.0 cm,[],contrast,119.635,159.605,True,False,True,12.0 cm,[],ts
+amos_0076,R,AMOS22,native,95.608,101.074,True,False,True,9.6 cm,[],native,94.893,104.79,True,False,True,9.5 cm,[],ts
+amos_0076,L,AMOS22,native,110.944,117.643,True,False,True,11.1 cm,[],native,112.173,124.928,True,False,True,11.2 cm,[],ts
+amos_0079,R,AMOS22,native,107.181,120.53,True,False,True,10.7 cm,[],native,106.185,120.966,True,False,True,10.6 cm,[],ts
+amos_0079,L,AMOS22,native,121.219,158.426,True,False,True,12.1 cm,[],native,116.615,156.303,True,False,True,11.7 cm,[],ts
+amos_0085,R,AMOS22,contrast,97.027,110.191,True,False,True,9.7 cm,[],contrast,96.269,106.754,True,False,True,9.6 cm,[],ts
+amos_0085,L,AMOS22,contrast,110.054,112.377,True,False,True,11.0 cm,[],contrast,109.671,110.772,True,False,True,11.0 cm,[],ts
+amos_0106,R,AMOS22,native,101.9,112.304,True,False,True,10.2 cm,[],native,102.876,115.408,True,False,True,10.3 cm,[],ts
+amos_0106,L,AMOS22,native,99.913,107.364,True,False,True,10.0 cm,[],native,99.819,109.77,True,False,True,10.0 cm,[],ts
+amos_0119,R,AMOS22,contrast,104.937,117.614,True,False,True,10.5 cm,[],contrast,105.224,115.177,True,False,True,10.5 cm,[],ts
+amos_0119,L,AMOS22,contrast,103.905,126.582,True,False,True,10.4 cm,[],contrast,103.128,125.375,True,False,True,10.3 cm,[],ts
+amos_0121,R,AMOS22,contrast,107.945,148.444,True,False,True,10.8 cm,[],contrast,109.005,147.84,True,False,True,10.9 cm,[],ts
+amos_0121,L,AMOS22,contrast,90.347,56.778,True,False,True,9.0 cm,[],contrast,88.606,72.524,True,True,False,,[],ts
+amos_0127,R,AMOS22,native,138.212,204.986,True,False,True,13.8 cm,[],native,137.026,134.208,True,False,True,13.7 cm,[],ts
+amos_0127,L,AMOS22,native,137.678,238.889,True,False,True,13.8 cm,[],native,129.949,153.282,True,False,True,13.0 cm,[],ts
+amos_0150,R,AMOS22,native,106.597,187.064,True,False,True,10.7 cm,[],native,105.702,181.079,True,False,True,10.6 cm,[],ts
+amos_0150,L,AMOS22,native,115.025,181.801,True,False,True,11.5 cm,[],native,111.382,178.797,True,False,True,11.1 cm,[],ts
+amos_0174,R,AMOS22,contrast,121.057,179.845,True,False,True,12.1 cm,[],contrast,121.236,175.407,True,False,True,12.1 cm,[],ts
+amos_0174,L,AMOS22,contrast,119.329,178.567,True,False,True,11.9 cm,[],contrast,119.263,176.637,True,False,True,11.9 cm,[],ts
+amos_0177,R,AMOS22,contrast,106.737,120.382,True,False,True,10.7 cm,[],contrast,104.807,115.997,True,False,True,10.5 cm,[],ts
+amos_0177,L,AMOS22,contrast,105.616,114.202,True,False,True,10.6 cm,[],contrast,105.338,112.851,True,False,True,10.5 cm,[],ts
+amos_0181,R,AMOS22,contrast,108.001,127.425,True,False,True,10.8 cm,[],contrast,108.31,119.569,True,False,True,10.8 cm,[],ts
+amos_0181,L,AMOS22,contrast,114.074,137.894,True,False,True,11.4 cm,[],contrast,114.707,128.224,True,False,True,11.5 cm,[],ts
+amos_0184,R,AMOS22,contrast,107.739,137.104,True,False,True,10.8 cm,[],contrast,111.285,137.637,True,False,True,11.1 cm,[],ts
+amos_0184,L,AMOS22,contrast,113.253,152.701,True,False,True,11.3 cm,[],contrast,112.482,151.237,True,False,True,11.2 cm,[],ts
+amos_0197,R,AMOS22,contrast,125.927,166.254,True,False,True,12.6 cm,[],contrast,124.891,164.171,True,False,True,12.5 cm,[],ts
+amos_0197,L,AMOS22,contrast,123.369,167.458,True,False,True,12.3 cm,[],contrast,126.114,166.301,True,False,True,12.6 cm,[],ts
+amos_0212,R,AMOS22,native,110.06,127.754,True,False,True,11.0 cm,[],native,107.601,117.34,True,False,True,10.8 cm,[],ts
+amos_0212,L,AMOS22,native,110.952,129.583,True,False,True,11.1 cm,[],native,110.457,118.737,True,False,True,11.0 cm,[],ts
+amos_0235,R,AMOS22,contrast,118.002,160.762,True,False,True,11.8 cm,[],contrast,119.105,160.645,True,False,True,11.9 cm,[],ts
+amos_0235,L,AMOS22,contrast,114.223,143.351,True,False,True,11.4 cm,[],contrast,114.143,138.845,True,False,True,11.4 cm,[],ts
+amos_0245,R,AMOS22,native,98.429,92.856,True,False,True,9.8 cm,[],native,100.303,91.455,True,False,True,10.0 cm,[],ts
+amos_0245,L,AMOS22,native,94.587,92.724,True,False,True,9.5 cm,[],native,95.333,86.083,True,False,True,9.5 cm,[],ts
+amos_0255,R,AMOS22,contrast,114.292,150.095,True,False,True,11.4 cm,[],contrast,116.449,148.429,True,False,True,11.6 cm,[],ts
+amos_0255,L,AMOS22,contrast,112.39,147.445,True,False,True,11.2 cm,[],contrast,113.686,143.786,True,False,True,11.4 cm,[],ts
+amos_0272,R,AMOS22,contrast,110.699,134.401,True,False,True,11.1 cm,[],contrast,113.113,132.935,True,False,True,11.3 cm,[],ts
+amos_0272,L,AMOS22,contrast,104.922,137.986,True,False,True,10.5 cm,['1.3 cm'],contrast,107.233,134.593,True,False,True,10.7 cm,[],ts
+amos_0292,R,AMOS22,native,115.339,125.562,True,False,True,11.5 cm,[],native,117.117,122.506,True,False,True,11.7 cm,[],ts
+amos_0292,L,AMOS22,native,107.146,136.47,True,False,True,10.7 cm,[],native,102.684,125.864,True,False,True,10.3 cm,[],ts
+amos_0294,R,AMOS22,contrast,111.773,212.695,True,False,True,11.2 cm,[],contrast,112.233,205.611,True,False,True,11.2 cm,[],ts
+amos_0294,L,AMOS22,contrast,114.018,229.048,True,False,True,11.4 cm,['2.0 cm'],contrast,115.414,220.71,True,False,True,11.5 cm,['1.7 cm'],ts
+amos_0296,R,AMOS22,native,92.955,77.214,True,False,True,9.3 cm,[],native,93.807,79.582,True,False,True,9.4 cm,[],ts
+amos_0296,L,AMOS22,native,85.034,62.054,True,False,True,8.5 cm,[],native,85.964,61.358,True,False,True,8.6 cm,[],ts
+amos_0297,R,AMOS22,contrast,122.107,198.036,True,False,True,12.2 cm,[],contrast,124.16,197.505,True,False,True,12.4 cm,[],ts
+amos_0297,L,AMOS22,contrast,119.413,191.739,True,False,True,11.9 cm,[],contrast,122.517,191.583,True,False,True,12.3 cm,[],ts
+amos_0311,R,AMOS22,contrast,91.093,103.602,True,False,True,9.1 cm,[],contrast,92.147,102.531,True,False,True,9.2 cm,[],ts
+amos_0311,L,AMOS22,contrast,98.965,122.344,True,False,True,9.9 cm,[],contrast,100.604,120.806,True,False,True,10.1 cm,[],ts
+amos_0317,R,AMOS22,contrast,110.638,125.821,True,False,True,11.1 cm,[],contrast,111.179,124.255,True,False,True,11.1 cm,[],ts
+amos_0317,L,AMOS22,contrast,104.02,117.353,True,False,True,10.4 cm,[],contrast,102.435,111.756,True,False,True,10.2 cm,[],ts
+amos_0325,R,AMOS22,native,113.298,134.498,True,False,True,11.3 cm,[],native,115.873,136.173,True,False,True,11.6 cm,[],ts
+amos_0325,L,AMOS22,native,122.451,161.016,True,False,True,12.2 cm,[],native,124.355,160.547,True,False,True,12.4 cm,[],ts
+amos_0339,R,AMOS22,native,106.405,133.07,True,False,True,10.6 cm,[],native,106.465,142.009,True,False,True,10.6 cm,[],ts
+amos_0339,L,AMOS22,native,110.97,170.277,True,False,True,11.1 cm,[],native,113.214,170.217,True,False,True,11.3 cm,[],ts
+amos_0341,R,AMOS22,contrast,115.912,130.919,True,False,True,11.6 cm,[],contrast,114.834,127.853,True,False,True,11.5 cm,[],ts
+amos_0341,L,AMOS22,contrast,111.906,143.012,True,False,True,11.2 cm,[],contrast,112.601,134.075,True,False,True,11.3 cm,[],ts
+amos_0352,R,AMOS22,contrast,128.701,170.436,True,False,True,12.9 cm,[],contrast,128.441,165.667,True,False,True,12.8 cm,[],ts
+amos_0352,L,AMOS22,contrast,135.552,171.282,True,False,True,13.6 cm,[],contrast,135.667,170.724,True,False,True,13.6 cm,[],ts
+amos_0358,R,AMOS22,native,126.365,169.307,True,False,True,12.6 cm,[],native,121.529,160.827,True,False,True,12.2 cm,[],ts
+amos_0358,L,AMOS22,native,125.278,152.044,True,False,True,12.5 cm,[],native,125.574,147.509,True,False,True,12.6 cm,[],ts
+amos_0365,R,AMOS22,native,109.378,138.443,True,False,True,10.9 cm,[],native,108.002,140.001,True,False,True,10.8 cm,[],ts
+amos_0365,L,AMOS22,native,102.979,134.014,True,False,True,10.3 cm,[],native,104.066,129.1,True,False,True,10.4 cm,[],ts
+amos_0373,R,AMOS22,native,86.604,86.569,True,False,True,8.7 cm,[],native,88.851,90.01,True,False,True,8.9 cm,[],ts
+amos_0373,L,AMOS22,native,88.49,101.831,True,False,True,8.8 cm,[],native,89.248,100.57,True,False,True,8.9 cm,[],ts
+amos_0390,R,AMOS22,native,100.618,133.786,True,False,True,10.1 cm,[],native,101.626,128.388,True,False,True,10.2 cm,[],ts
+amos_0390,L,AMOS22,native,106.028,141.899,True,False,True,10.6 cm,[],native,104.605,139.554,True,False,True,10.5 cm,[],ts
+amos_0404,R,AMOS22,native,117.264,151.501,True,False,True,11.7 cm,[],native,114.478,138.621,True,False,True,11.4 cm,[],ts
+amos_0404,L,AMOS22,native,123.94,179.638,True,False,True,12.4 cm,[],native,121.434,170.474,True,False,True,12.1 cm,[],ts
+amos_0410,R,AMOS22,native,119.872,303.946,True,False,True,12.0 cm,[],native,118.783,291.208,True,False,True,11.9 cm,[],ts
+amos_0410,L,AMOS22,native,129.501,329.624,True,False,True,13.0 cm,[],native,128.863,314.286,True,False,True,12.9 cm,[],ts
+case_00002,R,KiTS23,contrast,124.209,275.797,True,False,True,12.4 cm,['5.6 cm'],contrast,123.906,248.644,True,False,True,12.4 cm,['4.6 cm'],ts
+case_00002,L,KiTS23,contrast,126.481,286.817,True,False,True,12.6 cm,['4.4 cm'],contrast,126.181,233.06,True,False,True,12.6 cm,[],ts
+case_00004,R,KiTS23,indeterminate,119.203,198.25,True,False,True,11.9 cm,[],indeterminate,119.296,182.083,True,False,True,11.9 cm,[],ts
+case_00004,L,KiTS23,indeterminate,128.414,251.965,True,False,True,12.8 cm,[],indeterminate,129.384,230.652,True,False,True,12.9 cm,[],ts
+case_00013,R,KiTS23,contrast,112.866,167.074,True,False,True,11.3 cm,[],contrast,108.549,136.91,True,False,True,10.9 cm,[],ts
+case_00013,L,KiTS23,contrast,114.244,136.052,True,False,True,11.4 cm,[],contrast,112.346,124.372,True,False,True,11.2 cm,[],ts
+case_00014,R,KiTS23,contrast,124.167,176.146,True,False,True,12.4 cm,[],contrast,123.065,167.713,True,False,True,12.3 cm,[],ts
+case_00014,L,KiTS23,contrast,114.632,142.672,True,False,True,11.5 cm,[],contrast,112.547,126.994,True,False,True,11.3 cm,[],ts
+case_00019,R,KiTS23,contrast,125.353,246.589,True,False,True,12.5 cm,[],contrast,126.976,212.305,True,False,True,12.7 cm,[],ts
+case_00019,L,KiTS23,contrast,144.962,260.999,True,False,True,14.5 cm,[],contrast,141.045,224.105,True,False,True,14.1 cm,[],ts
+case_00023,R,KiTS23,contrast,127.705,248.682,True,False,True,12.8 cm,[],contrast,128.133,226.97,True,False,True,12.8 cm,[],ts
+case_00023,L,KiTS23,contrast,148.108,280.84,True,False,True,14.8 cm,[],contrast,148.282,257.653,True,False,True,14.8 cm,[],ts
+case_00025,R,KiTS23,contrast,124.607,211.211,True,False,True,12.5 cm,[],contrast,121.39,196.194,True,False,True,12.1 cm,[],ts
+case_00025,L,KiTS23,contrast,163.164,698.717,True,True,False,,[],contrast,158.121,517.748,True,False,True,15.8 cm,[],ts
+case_00026,R,KiTS23,contrast,157.672,615.825,True,True,False,,[],contrast,155.733,498.987,True,False,True,15.6 cm,['5.2 cm'],ts
+case_00026,L,KiTS23,contrast,139.761,321.287,True,False,True,14.0 cm,[],contrast,137.217,269.552,True,False,True,13.7 cm,[],ts
+case_00036,R,KiTS23,contrast,131.481,260.457,True,False,True,13.1 cm,[],contrast,123.86,222.005,True,False,True,12.4 cm,[],ts
+case_00036,L,KiTS23,contrast,145.579,394.898,True,False,True,14.6 cm,[],contrast,137.729,321.013,True,False,True,13.8 cm,[],ts
+case_00045,R,KiTS23,contrast,103.951,119.447,True,False,True,10.4 cm,['3.4 cm'],contrast,101.279,107.082,True,False,True,10.1 cm,['3.4 cm'],ts
+case_00045,L,KiTS23,contrast,100.495,148.519,True,False,True,10.0 cm,[],contrast,97.789,98.237,True,False,True,9.8 cm,[],ts
+case_00046,R,KiTS23,contrast,136.262,205.902,True,False,True,13.6 cm,[],contrast,130.695,176.333,True,False,True,13.1 cm,[],ts
+case_00046,L,KiTS23,contrast,140.378,261.6,True,False,True,14.0 cm,['5.2 cm'],contrast,139.412,223.28,True,False,True,13.9 cm,[],ts
+case_00049,R,KiTS23,contrast,113.367,187.85,True,False,True,11.3 cm,[],contrast,111.476,164.843,True,False,True,11.1 cm,[],ts
+case_00049,L,KiTS23,contrast,118.499,230.483,True,False,True,11.8 cm,[],contrast,118.3,203.445,True,False,True,11.8 cm,[],ts
+case_00051,R,KiTS23,contrast,126.989,257.675,True,False,True,12.7 cm,['2.4 cm'],contrast,125.698,227.447,True,False,True,12.6 cm,[],ts
+case_00051,L,KiTS23,contrast,128.922,213.982,True,False,True,12.9 cm,[],contrast,128.972,188.743,True,False,True,12.9 cm,[],ts
+case_00053,R,KiTS23,contrast,96.588,142.0,True,False,True,9.7 cm,[],contrast,96.71,128.608,True,False,True,9.7 cm,[],ts
+case_00053,L,KiTS23,contrast,101.584,189.735,True,False,True,10.2 cm,['4.0 cm'],contrast,109.341,142.546,True,False,True,10.9 cm,[],ts
+case_00056,R,KiTS23,contrast,192.374,998.553,True,True,False,,[],contrast,114.749,317.618,True,True,False,,[],ts
+case_00056,L,KiTS23,contrast,150.607,296.231,True,False,True,15.1 cm,[],contrast,150.28,278.0,True,False,True,15.0 cm,[],ts
+case_00069,R,KiTS23,contrast,132.528,300.93,True,False,True,13.3 cm,['3.9 cm'],contrast,129.758,259.176,True,False,True,13.0 cm,[],ts
+case_00069,L,KiTS23,contrast,138.075,323.753,True,False,True,13.8 cm,"['3.2 cm', '5.9 cm']",contrast,136.743,293.532,True,False,True,13.7 cm,"['3.2 cm', '5.7 cm']",ts
+case_00074,R,KiTS23,contrast,127.869,177.712,True,False,True,12.8 cm,[],contrast,127.652,160.057,True,False,True,12.8 cm,[],ts
+case_00074,L,KiTS23,contrast,129.296,179.293,True,False,True,12.9 cm,[],contrast,124.247,118.285,True,False,True,12.4 cm,[],ts
+case_00078,R,KiTS23,contrast,137.66,340.784,True,False,True,13.8 cm,[],contrast,138.359,307.492,True,False,True,13.8 cm,[],ts
+case_00078,L,KiTS23,contrast,170.667,985.755,True,True,False,,[],contrast,172.283,792.142,True,True,False,,[],ts
+case_00081,R,KiTS23,contrast,147.02,298.999,True,False,True,14.7 cm,[],contrast,143.068,268.912,True,False,True,14.3 cm,[],ts
+case_00081,L,KiTS23,contrast,126.432,262.919,True,False,True,12.6 cm,[],contrast,126.197,233.201,True,False,True,12.6 cm,[],ts
+case_00084,R,KiTS23,contrast,157.108,408.102,True,False,True,15.7 cm,[],contrast,152.771,359.055,True,False,True,15.3 cm,[],ts
+case_00084,L,KiTS23,contrast,176.193,360.447,True,False,True,17.6 cm,"['2.2 cm', '5.2 cm']",contrast,167.206,318.144,True,False,True,16.7 cm,['2.1 cm'],ts
+case_00089,R,KiTS23,contrast,116.467,235.16,True,False,True,11.6 cm,[],contrast,114.22,209.491,True,False,True,11.4 cm,[],ts
+case_00089,L,KiTS23,contrast,118.369,303.184,True,False,True,11.8 cm,[],contrast,117.46,267.159,True,False,True,11.7 cm,[],ts
+case_00094,R,KiTS23,contrast,142.399,319.36,True,False,True,14.2 cm,['2.5 cm'],contrast,141.426,260.15,True,False,True,14.1 cm,['3.7 cm'],ts
+case_00094,L,KiTS23,contrast,137.546,304.534,True,False,True,13.8 cm,[],contrast,136.455,247.452,True,False,True,13.6 cm,[],ts
+case_00105,R,KiTS23,contrast,136.334,217.13,True,False,True,13.6 cm,['4.3 cm'],contrast,132.851,181.362,True,False,True,13.3 cm,['3.9 cm'],ts
+case_00105,L,KiTS23,contrast,123.265,148.51,True,False,True,12.3 cm,[],contrast,116.013,126.44,True,False,True,11.6 cm,[],ts
+case_00117,R,KiTS23,contrast,127.093,284.85,True,False,True,12.7 cm,[],contrast,127.342,242.318,True,False,True,12.7 cm,[],ts
+case_00117,L,KiTS23,contrast,152.651,359.786,True,False,True,15.3 cm,"['1.7 cm', '5.9 cm']",contrast,153.413,314.363,True,False,True,15.3 cm,['5.8 cm'],ts
+case_00126,R,KiTS23,contrast,142.783,400.26,True,False,True,14.3 cm,[],contrast,140.866,335.183,True,False,True,14.1 cm,[],ts
+case_00126,L,KiTS23,contrast,154.156,365.669,True,False,True,15.4 cm,[],contrast,153.047,337.979,True,False,True,15.3 cm,[],ts
+case_00153,R,KiTS23,contrast,132.345,248.274,True,False,True,13.2 cm,[],contrast,130.663,220.978,True,False,True,13.1 cm,[],ts
+case_00153,L,KiTS23,contrast,131.879,223.075,True,False,True,13.2 cm,[],contrast,131.708,197.204,True,False,True,13.2 cm,[],ts
+case_00173,R,KiTS23,contrast,124.645,181.257,True,False,True,12.5 cm,[],contrast,125.981,170.513,True,False,True,12.6 cm,[],ts
+case_00173,L,KiTS23,contrast,126.887,209.674,True,False,True,12.7 cm,[],contrast,126.977,183.547,True,False,True,12.7 cm,[],ts
+case_00176,R,KiTS23,indeterminate,127.351,295.444,True,False,True,12.7 cm,[],indeterminate,128.48,261.621,True,False,True,12.8 cm,[],ts
+case_00176,L,KiTS23,indeterminate,123.006,301.018,True,False,True,12.3 cm,[],indeterminate,123.741,259.309,True,False,True,12.4 cm,[],ts
+case_00193,R,KiTS23,contrast,105.054,138.847,True,False,True,10.5 cm,['4.1 cm'],contrast,106.97,122.728,True,False,True,10.7 cm,[],ts
+case_00193,L,KiTS23,contrast,104.548,126.152,True,False,True,10.5 cm,[],contrast,105.081,114.379,True,False,True,10.5 cm,[],ts
+case_00196,R,KiTS23,contrast,118.535,240.924,True,False,True,11.9 cm,[],contrast,117.217,209.951,True,False,True,11.7 cm,[],ts
+case_00196,L,KiTS23,contrast,120.549,254.148,True,False,True,12.1 cm,['4.7 cm'],contrast,119.609,229.476,True,False,True,12.0 cm,['4.1 cm'],ts
+case_00201,R,KiTS23,contrast,136.152,296.733,True,False,True,13.6 cm,[],contrast,135.848,270.692,True,False,True,13.6 cm,[],ts
+case_00201,L,KiTS23,contrast,138.037,304.903,True,False,True,13.8 cm,[],contrast,137.889,269.25,True,False,True,13.8 cm,[],ts
+case_00222,R,KiTS23,contrast,130.842,307.373,True,False,True,13.1 cm,[],contrast,128.94,281.593,True,False,True,12.9 cm,[],ts
+case_00222,L,KiTS23,contrast,137.732,387.113,True,False,True,13.8 cm,[],contrast,132.249,327.021,True,False,True,13.2 cm,[],ts
+case_00223,R,KiTS23,contrast,126.881,202.153,True,False,True,12.7 cm,[],contrast,125.434,176.536,True,False,True,12.5 cm,[],ts
+case_00223,L,KiTS23,contrast,182.773,970.378,True,True,False,,[],contrast,96.507,104.094,True,False,True,9.7 cm,['3.3 cm'],ts
+case_00253,R,KiTS23,contrast,121.744,233.001,True,False,True,12.2 cm,[],contrast,118.598,171.199,True,False,True,11.9 cm,[],ts
+case_00253,L,KiTS23,contrast,117.999,194.284,True,False,True,11.8 cm,[],contrast,116.957,175.413,True,False,True,11.7 cm,[],ts
+case_00261,R,KiTS23,contrast,111.758,163.407,True,False,True,11.2 cm,[],contrast,112.744,156.814,True,False,True,11.3 cm,[],ts
+case_00261,L,KiTS23,contrast,125.738,237.05,True,False,True,12.6 cm,[],contrast,127.96,214.886,True,False,True,12.8 cm,[],ts
+case_00270,R,KiTS23,contrast,123.474,294.014,True,False,True,12.3 cm,[],contrast,120.639,239.302,True,False,True,12.1 cm,[],ts
+case_00270,L,KiTS23,contrast,135.853,239.404,True,False,True,13.6 cm,['3.1 cm'],contrast,135.292,197.772,True,False,True,13.5 cm,['3.0 cm'],ts
+case_00277,R,KiTS23,contrast,91.009,93.561,True,False,True,9.1 cm,[],contrast,87.776,75.844,True,False,True,8.8 cm,[],ts
+case_00277,L,KiTS23,contrast,109.235,157.049,True,False,True,10.9 cm,[],contrast,108.829,134.012,True,False,True,10.9 cm,[],ts
+case_00283,R,KiTS23,contrast,120.897,230.324,True,False,True,12.1 cm,[],contrast,121.769,197.38,True,False,True,12.2 cm,[],ts
+case_00283,L,KiTS23,contrast,119.966,323.307,True,False,True,12.0 cm,['3.6 cm'],contrast,120.141,273.9,True,False,True,12.0 cm,['3.6 cm'],ts
+case_00284,R,KiTS23,contrast,114.68,258.939,True,False,True,11.5 cm,['1.3 cm'],contrast,113.466,222.332,True,False,True,11.3 cm,[],ts
+case_00284,L,KiTS23,contrast,117.947,193.383,True,False,True,11.8 cm,[],contrast,115.926,173.464,True,False,True,11.6 cm,[],ts
+case_00285,R,KiTS23,contrast,118.425,181.155,True,False,True,11.8 cm,[],contrast,116.185,153.482,True,False,True,11.6 cm,[],ts
+case_00285,L,KiTS23,contrast,117.397,190.466,True,False,True,11.7 cm,[],contrast,116.791,155.532,True,False,True,11.7 cm,[],ts
+case_00288,R,KiTS23,contrast,106.977,133.301,True,False,True,10.7 cm,[],contrast,107.497,122.418,True,False,True,10.7 cm,[],ts
+case_00288,L,KiTS23,contrast,115.968,291.141,True,False,True,11.6 cm,['5.9 cm'],contrast,116.823,205.802,True,False,True,11.7 cm,[],ts
+case_00289,R,KiTS23,contrast,114.828,181.929,True,False,True,11.5 cm,[],contrast,112.636,156.012,True,False,True,11.3 cm,[],ts
+case_00289,L,KiTS23,contrast,122.217,248.026,True,False,True,12.2 cm,"['2.8 cm', '5.0 cm']",contrast,124.019,219.003,True,False,True,12.4 cm,"['2.8 cm', '5.0 cm']",ts
+case_00290,R,KiTS23,contrast,115.212,198.978,True,False,True,11.5 cm,['2.6 cm'],contrast,116.27,169.129,True,False,True,11.6 cm,[],ts
+case_00290,L,KiTS23,contrast,112.421,167.593,True,False,True,11.2 cm,[],contrast,114.095,144.622,True,False,True,11.4 cm,[],ts
+case_00292,R,KiTS23,indeterminate,128.097,329.957,True,False,True,12.8 cm,[],indeterminate,129.952,297.201,True,False,True,13.0 cm,[],ts
+case_00292,L,KiTS23,indeterminate,182.118,1578.113,True,True,False,,[],indeterminate,139.668,228.652,True,False,True,14.0 cm,[],ts
+case_00296,R,KiTS23,contrast,109.313,147.263,True,False,True,10.9 cm,[],contrast,105.972,123.537,True,False,True,10.6 cm,[],ts
+case_00296,L,KiTS23,contrast,110.029,140.329,True,False,True,11.0 cm,[],contrast,107.877,115.598,True,False,True,10.8 cm,[],ts
+case_00401,R,KiTS23,indeterminate,149.669,332.522,True,False,True,15.0 cm,[],indeterminate,147.583,297.174,True,False,True,14.8 cm,[],ts
+case_00401,L,KiTS23,indeterminate,147.944,328.96,True,False,True,14.8 cm,[],indeterminate,146.899,296.779,True,False,True,14.7 cm,[],ts
+case_00418,R,KiTS23,contrast,167.522,811.745,True,True,False,,[],contrast,165.91,442.258,True,False,True,16.6 cm,[],ts
+case_00418,L,KiTS23,contrast,157.488,385.369,True,False,True,15.7 cm,[],contrast,154.209,326.931,True,False,True,15.4 cm,[],ts
+case_00434,R,KiTS23,contrast,119.891,212.15,True,False,True,12.0 cm,[],contrast,118.106,180.368,True,False,True,11.8 cm,[],ts
+case_00434,L,KiTS23,contrast,132.947,235.092,True,False,True,13.3 cm,[],contrast,127.588,200.391,True,False,True,12.8 cm,[],ts
+case_00437,R,KiTS23,contrast,83.88,134.058,True,False,True,8.4 cm,[],contrast,82.53,121.927,True,False,True,8.3 cm,[],ts
+case_00437,L,KiTS23,contrast,142.412,283.789,True,False,True,14.2 cm,[],contrast,139.392,252.491,True,False,True,13.9 cm,[],ts
+case_00441,R,KiTS23,contrast,97.345,128.578,True,False,True,9.7 cm,[],contrast,96.247,108.203,True,False,True,9.6 cm,[],ts
+case_00441,L,KiTS23,contrast,112.001,126.204,True,False,True,11.2 cm,[],contrast,100.921,106.373,True,False,True,10.1 cm,[],ts
+case_00442,R,KiTS23,contrast,135.146,246.747,True,False,True,13.5 cm,[],contrast,137.101,220.062,True,False,True,13.7 cm,[],ts
+case_00442,L,KiTS23,contrast,157.558,339.759,True,False,True,15.8 cm,['4.7 cm'],contrast,158.018,272.49,True,False,True,15.8 cm,[],ts
+case_00448,R,KiTS23,contrast,135.577,279.005,True,False,True,13.6 cm,['4.8 cm'],contrast,134.563,246.37,True,False,True,13.5 cm,['4.6 cm'],ts
+case_00448,L,KiTS23,contrast,120.533,221.288,True,False,True,12.1 cm,[],contrast,120.086,198.775,True,False,True,12.0 cm,[],ts
+case_00455,R,KiTS23,contrast,116.371,200.342,True,False,True,11.6 cm,[],contrast,113.951,171.326,True,False,True,11.4 cm,[],ts
+case_00455,L,KiTS23,contrast,121.586,244.674,True,False,True,12.2 cm,['5.0 cm'],contrast,120.526,215.825,True,False,True,12.1 cm,['5.1 cm'],ts
+case_00458,R,KiTS23,contrast,110.227,168.08,True,False,True,11.0 cm,[],contrast,109.02,140.273,True,False,True,10.9 cm,[],ts
+case_00458,L,KiTS23,contrast,126.22,305.089,True,False,True,12.6 cm,[],contrast,124.604,244.796,True,False,True,12.5 cm,[],ts
+case_00463,R,KiTS23,contrast,101.831,160.688,True,False,True,10.2 cm,[],contrast,101.659,134.095,True,False,True,10.2 cm,[],ts
+case_00463,L,KiTS23,contrast,118.033,199.794,True,False,True,11.8 cm,[],contrast,116.381,174.449,True,False,True,11.6 cm,[],ts
+case_00464,R,KiTS23,contrast,119.661,189.607,True,False,True,12.0 cm,[],contrast,119.509,163.025,True,False,True,12.0 cm,[],ts
+case_00464,L,KiTS23,contrast,126.301,219.048,True,False,True,12.6 cm,[],contrast,125.598,186.149,True,False,True,12.6 cm,[],ts
+case_00465,R,KiTS23,contrast,162.055,355.706,True,False,True,16.2 cm,[],contrast,152.192,294.501,True,False,True,15.2 cm,[],ts
+case_00465,L,KiTS23,contrast,191.048,1008.236,True,True,False,,[],contrast,153.182,130.073,True,True,False,,[],ts
+case_00481,R,KiTS23,contrast,127.224,238.228,True,False,True,12.7 cm,[],contrast,124.868,200.571,True,False,True,12.5 cm,[],ts
+case_00481,L,KiTS23,contrast,169.736,776.329,True,True,False,,[],contrast,163.188,488.662,True,False,True,16.3 cm,[],ts
+case_00495,R,KiTS23,contrast,169.052,403.312,True,False,True,16.9 cm,[],contrast,160.571,326.874,True,False,True,16.1 cm,[],ts
+case_00495,L,KiTS23,contrast,150.409,318.372,True,False,True,15.0 cm,[],contrast,145.073,257.751,True,False,True,14.5 cm,[],ts
+case_00511,R,KiTS23,contrast,139.486,235.751,True,False,True,13.9 cm,[],contrast,138.09,191.517,True,False,True,13.8 cm,[],ts
+case_00511,L,KiTS23,contrast,137.768,268.865,True,False,True,13.8 cm,[],contrast,137.547,224.293,True,False,True,13.8 cm,[],ts
+case_00523,R,KiTS23,contrast,94.561,119.276,True,False,True,9.5 cm,['1.9 cm'],contrast,90.057,99.547,True,False,True,9.0 cm,[],ts
+case_00523,L,KiTS23,contrast,161.82,652.721,True,True,False,,[],contrast,146.958,504.219,True,False,True,14.7 cm,[],ts
+case_00524,R,KiTS23,contrast,125.879,253.004,True,False,True,12.6 cm,[],contrast,123.328,216.851,True,False,True,12.3 cm,[],ts
+case_00524,L,KiTS23,contrast,126.681,211.862,True,False,True,12.7 cm,[],contrast,125.214,186.054,True,False,True,12.5 cm,[],ts
+case_00529,R,KiTS23,contrast,103.089,153.563,True,False,True,10.3 cm,[],contrast,100.17,130.711,True,False,True,10.0 cm,[],ts
+case_00529,L,KiTS23,contrast,107.755,188.723,True,False,True,10.8 cm,[],contrast,103.735,160.537,True,False,True,10.4 cm,[],ts
+case_00535,R,KiTS23,contrast,127.254,260.026,True,False,True,12.7 cm,['5.3 cm'],contrast,126.57,230.688,True,False,True,12.7 cm,['5.2 cm'],ts
+case_00535,L,KiTS23,contrast,130.468,219.202,True,False,True,13.0 cm,[],contrast,130.801,187.389,True,False,True,13.1 cm,[],ts
+case_00539,R,KiTS23,contrast,169.077,401.717,True,False,True,16.9 cm,[],contrast,168.295,330.918,True,False,True,16.8 cm,[],ts
+case_00539,L,KiTS23,contrast,183.301,721.656,True,True,False,,[],contrast,180.746,585.452,True,True,False,,[],ts
+case_00544,R,KiTS23,contrast,126.886,217.475,True,False,True,12.7 cm,[],contrast,125.434,180.377,True,False,True,12.5 cm,[],ts
+case_00544,L,KiTS23,contrast,151.088,234.688,True,False,True,15.1 cm,"['2.3 cm', '2.6 cm', '2.8 cm']",contrast,142.851,188.271,True,False,True,14.3 cm,['2.4 cm'],ts
+case_00545,R,KiTS23,contrast,141.09,286.296,True,False,True,14.1 cm,[],contrast,139.835,228.667,True,False,True,14.0 cm,[],ts
+case_00545,L,KiTS23,contrast,198.024,950.736,True,True,False,,[],contrast,155.123,447.343,True,False,True,15.5 cm,[],ts
+case_00546,R,KiTS23,contrast,136.948,302.858,True,False,True,13.7 cm,[],contrast,132.7,234.492,True,False,True,13.3 cm,[],ts
+case_00546,L,KiTS23,contrast,124.992,240.903,True,False,True,12.5 cm,[],contrast,124.093,183.802,True,False,True,12.4 cm,[],ts
+case_00560,R,KiTS23,contrast,73.534,62.877,True,False,True,7.4 cm,[],contrast,73.203,50.712,True,False,True,7.3 cm,[],ts
+case_00560,L,KiTS23,contrast,112.949,170.797,True,False,True,11.3 cm,[],contrast,81.938,103.236,True,False,True,8.2 cm,[],ts
+case_00562,R,KiTS23,contrast,114.651,206.396,True,False,True,11.5 cm,[],contrast,116.347,167.508,True,False,True,11.6 cm,[],ts
+case_00562,L,KiTS23,contrast,123.669,192.681,True,False,True,12.4 cm,[],contrast,124.607,163.778,True,False,True,12.5 cm,[],ts
+case_00570,R,KiTS23,contrast,131.071,198.846,True,False,True,13.1 cm,[],contrast,123.15,169.164,True,False,True,12.3 cm,[],ts
+case_00570,L,KiTS23,contrast,129.996,232.292,True,False,True,13.0 cm,[],contrast,125.955,196.529,True,False,True,12.6 cm,[],ts
+case_00585,R,KiTS23,contrast,123.553,197.168,True,False,True,12.4 cm,[],contrast,123.014,179.83,True,False,True,12.3 cm,[],ts
+case_00585,L,KiTS23,contrast,121.66,195.317,True,False,True,12.2 cm,[],contrast,122.329,181.087,True,False,True,12.2 cm,[],ts
+case_00586,R,KiTS23,contrast,121.867,181.091,True,False,True,12.2 cm,[],contrast,118.918,158.489,True,False,True,11.9 cm,[],ts
+case_00586,L,KiTS23,contrast,157.921,486.725,True,True,False,,[],contrast,155.238,409.221,True,True,False,,[],ts

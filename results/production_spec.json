@@ -1,0 +1,25 @@
+{
+ "spacing_mm": 1.5,
+ "roi": [
+  96,
+  96,
+  96
+ ],
+ "overlap": 0.5,
+ "blend": "gaussian",
+ "hu_window": [
+  -200,
+  300
+ ],
+ "orientation": "RAS",
+ "interp_image": "trilinear",
+ "interp_label": "nearest",
+ "sw_batch": 2,
+ "amp": true,
+ "checkpoint": "F:\\kidney\\code\\ckpt_01\\best.pt",
+ "ckpt_sha256": "9de3f1c3e1ab6c6c",
+ "feature_version": 2,
+ "kidney_selection": "largest lateral connected component per side; components within |x_frac-0.5| < 0.07 are midline structures (bladder, bowel) and are never kidneys",
+ "note": "Inference configuration is part of the frozen spec: 128^3 @ 0.25 agrees with this only at Dice 0.981 / volume ratio 0.970, so a different sliding window invalidates the sinus reference.",
+ "frozen": "2026-09-26T01:22:35"
+}

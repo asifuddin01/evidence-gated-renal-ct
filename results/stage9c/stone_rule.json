@@ -1,0 +1,19 @@
+{
+ "version": "9c.1",
+ "fitted_on": "train",
+ "phase": "contrast",
+ "peak_hu": 400,
+ "min_mm": 2.0,
+ "max_mm": 30.0,
+ "max_elongation": 3.0,
+ "max_outside_hull": 0.5,
+ "excreted_gate_ml": 2.0,
+ "target_ppv": 0.8,
+ "ppv_target_reached": true,
+ "allow_absent": false,
+ "train": {
+  "tp": 11,
+  "fp": 0,
+  "fn": 1
+ }
+}

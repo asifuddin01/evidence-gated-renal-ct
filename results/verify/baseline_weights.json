@@ -1,0 +1,45 @@
+{
+ "nv_reason_ct": {
+  "repo": "nvidia/NV-Reason-CT",
+  "commit": "386b93e034983f6c1fc841a43833a1b6a0cd9c13",
+  "license": "openmdw-1.1",
+  "files": "all",
+  "local_path": "F:\\kidney\\data\\_hf\\hub\\models--nvidia--NV-Reason-CT\\snapshots\\386b93e034983f6c1fc841a43833a1b6a0cd9c13",
+  "bytes": 10665955295,
+  "downloaded": "2026-10-21"
+ },
+ "medgemma": {
+  "repo": "google/medgemma-1.5-4b-it",
+  "commit": "91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b",
+  "license": "other",
+  "files": "all",
+  "local_path": "F:\\kidney\\data\\_hf\\hub\\models--google--medgemma-1.5-4b-it\\snapshots\\91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b",
+  "bytes": 8639646105,
+  "downloaded": "2026-10-21"
+ },
+ "merlin": {
+  "repo": "stanfordmimi/Merlin",
+  "commit": "8789c761787c7686e45c7bc95036adb804c1cfa0",
+  "file": "resnet_gpt2_best_stanford_report_generation_average_mtl.pt",
+  "license": "mit",
+  "local_path": "F:\\kidney\\data\\_hf\\hub\\models--stanfordmimi--Merlin\\snapshots\\8789c761787c7686e45c7bc95036adb804c1cfa0\\resnet_gpt2_best_stanford_report_generation_average_mtl.pt",
+  "radllama_repo": "StanfordAIMI/RadLLaMA-7b",
+  "radllama_commit": "bf6783d7d4a845159ebb6c2cccca0001cd1336cb",
+  "radllama_path": "F:\\kidney\\data\\_hf\\hub\\models--StanfordAIMI--RadLLaMA-7b\\snapshots\\bf6783d7d4a845159ebb6c2cccca0001cd1336cb",
+  "code": "StanfordMIMI/Merlin@e1552df771367aa2589ec7dcfd3151dc91f8ce74"
+ },
+ "hulu14": {
+  "repo": "ZJU-AI4H/Hulu-Med-14B",
+  "commit": "b30d9161b8c23a79e20e1eca3891f63697531904",
+  "license": "apache-2.0",
+  "local_path": "F:\\kidney\\data\\_hf\\hub\\models--ZJU-AI4H--Hulu-Med-14B\\snapshots\\b30d9161b8c23a79e20e1eca3891f63697531904",
+  "code": "ZJUI-AI4H/Hulu-Med@6d4d47aa014342b1beda70695ab7c799edc7ade6"
+ },
+ "hulu32": {
+  "repo": "ZJU-AI4H/Hulu-Med-32B",
+  "commit": "dfac09d0653d00ac974c02a09caacaaab22fa819",
+  "license": "apache-2.0",
+  "local_path": "F:\\kidney\\data\\_hf\\hub\\models--ZJU-AI4H--Hulu-Med-32B\\snapshots\\dfac09d0653d00ac974c02a09caacaaab22fa819",
+  "code": "ZJUI-AI4H/Hulu-Med@6d4d47aa014342b1beda70695ab7c799edc7ade6"
+ }
+}

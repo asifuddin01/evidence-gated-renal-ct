@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this archived release."
+type: software
+title: "Evidence-Gated Automated Reporting of Renal CT: code and aggregate results"
+version: "v1.0.0"
+doi: "10.5281/zenodo.25441991"
+license: MIT
+repository-code: "https://github.com/asifuddin01/evidence-gated-renal-ct"
+authors:
+  - family-names: Uddin
+    given-names: "Md. Asif"
+    affiliation: "BRAC University"
+    email: "md.asif.uddin@g.bracu.ac.bd"
+  - family-names: Farhan
+    given-names: Niloy
+    affiliation: "BRAC University"
+  - family-names: Alam
+    given-names: "Md. Golam Rabiul"
+    affiliation: "BRAC University"
+preferred-citation:
+  type: unpublished
+  title: "Evidence-Gated Automated Reporting of Renal CT"
+  year: 2026
+  authors:
+    - family-names: Uddin
+      given-names: "Md. Asif"
+    - family-names: Farhan
+      given-names: Niloy
+    - family-names: Alam
+      given-names: "Md. Golam Rabiul"

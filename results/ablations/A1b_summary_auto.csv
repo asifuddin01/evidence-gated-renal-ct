@@ -1,0 +1,18 @@
+measure,k,n,share,ci,weighted
+rewrite identical to our text (whitespace aside),43,476,0.09033613445378151,0.068–0.119,0.09267493230725381
+rewrites cut off at the token limit,0,476,0.0,0.000–0.008,0.0
+a number dropped,1,476,0.0021008403361344537,0.000–0.012,0.0008230012825994015
+a number changed or invented,30,476,0.06302521008403361,0.045–0.089,0.04471996579734929
+a number reformatted only (same value),0,476,0.0,0.000–0.008,0.0
+an absence or normal statement added,0,476,0.0,0.000–0.008,0.0
+a hydronephrosis / stone / mass statement added,0,476,0.0,0.000–0.008,0.0
+a cyst dropped,0,476,0.0,0.000–0.008,0.0
+a cyst invented or moved,2,476,0.004201680672268907,0.001–0.015,0.001646002565198803
+a length given to the other kidney,0,476,0.0,0.000–0.008,0.0
+ANY meaning-changing error (scorer),30,476,0.06302521008403361,0.045–0.089,0.04471996579734929
+qualitative terms added (not checked by the verifier),0,476,0.0,0.000–0.008,0.0
+blocked by the verifier (content checks 1-2),2,476,0.004201680672268907,0.001–0.015,0.001646002565198803
+  scorer-flagged errors blocked,2,30,0.06666666666666667,0.018–0.213,0.036806883365200785
+  scorer-flagged errors passed (residual),28,30,0.9333333333333333,0.787–0.982,0.9631931166347997
+  rewrites without a scorer flag blocked,0,446,0.0,0.000–0.009,0.0
+fails only the layout check (check 3),428,476,0.8991596638655462,0.869–0.923,0.9024796921761435

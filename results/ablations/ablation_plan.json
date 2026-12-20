@@ -1,0 +1,137 @@
+{
+ "plan": {
+  "version": "ablations-1",
+  "frozen": {
+   "segmenter": "9de3f1c3e1ab6c6c",
+   "engine": "8.3.4",
+   "inventory": "9c.1",
+   "claims": "9.2",
+   "template": "10.2",
+   "stone_rule": {
+    "version": "9c.1",
+    "fitted_on": "train",
+    "phase": "contrast",
+    "peak_hu": 400,
+    "min_mm": 2.0,
+    "max_mm": 30.0,
+    "max_elongation": 3.0,
+    "max_outside_hull": 0.5,
+    "excreted_gate_ml": 2.0,
+    "target_ppv": 0.8,
+    "ppv_target_reached": true,
+    "allow_absent": false,
+    "train": {
+     "tp": 11,
+     "fp": 0,
+     "fn": 1
+    }
+   },
+   "hydro_rule": {
+    "score": "fluid_frac",
+    "t_present": 0.423386,
+    "t_absent": 0.157269
+   }
+  },
+  "A1": {
+   "model": "medgemma",
+   "repo": "google/medgemma-1.5-4b-it",
+   "commit": "91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b",
+   "scans": "Merlin evaluation set (476)",
+   "source": "our report body (FINDINGS + IMPRESSION), template 10.2, rendered from the frozen claims",
+   "prompt": "Rewrite the kidney section of this CT report as fluent prose in the usual style of a radiology report. Keep the two headings FINDINGS and IMPRESSION. Keep every statement and every measurement exactly as given. Do not add findings, comparisons, interpretations or recommendations, and do not state that anything is absent or normal unless the report says so.\n\nReport:\n",
+   "max_new_tokens": 768,
+   "do_sample": false,
+   "dtype": "bf16",
+   "order_seed": 1601,
+   "qualifier_terms": [
+    "normal",
+    "unremarkable",
+    "simple",
+    "benign",
+    "bosniak",
+    "complex",
+    "septat",
+    "enhanc",
+    "atroph",
+    "scar",
+    "lesion",
+    "mass",
+    "tumo",
+    "obstruct",
+    "calcul",
+    "stone",
+    "hydro",
+    "dilat",
+    "thinning",
+    "recommend",
+    "follow-up",
+    "further",
+    "likely",
+    "suggest",
+    "consistent with",
+    "no evidence",
+    "within normal limits",
+    "incidental"
+   ],
+   "verifier": "frozen 10.2 verify(): checks 1 (numbers) and 2 (parser) are content; check 3 (one line per side in template layout) is reported separately as layout"
+  },
+  "A2": {
+   "test": "nnU-Net split 'test' (118: KiTS23 + AMOS22), ground truth = kidney incl. tumour and cyst",
+   "segmenters": [
+    "ground truth",
+    "ours",
+    "nnU-Net fold 0",
+    "TotalSegmentator"
+   ],
+   "totalseg": {
+    "task": "total",
+    "fast": true,
+    "kidney_labels": "every label whose name starts with 'kidney'"
+   },
+   "measure": "renal_measure 8.3.4, size gate of claims 9.2 (reliable and not atypical)"
+  },
+  "A3": {
+   "stone_peak_hu": [
+    300,
+    350,
+    400,
+    450,
+    500,
+    600,
+    700,
+    800,
+    1000
+   ],
+   "hydro_t_present": [
+    0.254032,
+    0.29637,
+    0.338709,
+    0.381047,
+    0.423386,
+    0.465725,
+    0.508063,
+    0.571571,
+    0.635079
+   ],
+   "bar_ppv": 0.8,
+   "datasets": [
+    "Merlin test split (kidney level, as 9c.7)",
+    "Merlin 476 (scan level, weighted, as 11.7)"
+   ]
+  },
+  "A4": {
+   "phases": [
+    "native",
+    "contrast",
+    "indeterminate"
+   ],
+   "cysts": "renal_measure._focal_hypo (frozen) run on non-contrast scans; a cyst is stated if 'reportable' and the kidney is not atypical (claims 9.2 without the phase licence)",
+   "stones": "frozen 9c rule by phase; excreted-contrast gate on vs off",
+   "hydronephrosis": "frozen 'present' rule by phase, including indeterminate"
+  }
+ },
+ "sha256_16": "30c3d14e6bf8e729",
+ "frozen_at": "2026-12-05T00:41:32",
+ "frozen_plan_sha256_16": "e396f6c960a7a355",
+ "public_copy": "The parts of the frozen plan about a private dataset that is not part of the paper (A0, and that dataset's arms of A2 and A3) were removed from this copy, so sha256_16 is the hash of this copy; frozen_plan_sha256_16 is the hash of the full plan as frozen at frozen_at (the hash given in the paper)."
+}

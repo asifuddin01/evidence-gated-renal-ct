@@ -1,0 +1,22 @@
+{
+ "name": "sinus_kits23",
+ "rows": 960,
+ "cols": [
+  "case",
+  "side",
+  "paren_ml",
+  "lesion_ml",
+  "sinus_ml",
+  "sinus_pct",
+  "fat_frac",
+  "fluid_frac",
+  "soft_frac",
+  "high_frac",
+  "sinus_p50",
+  "dataset"
+ ],
+ "saved": "2026-09-12T10:24:17",
+ "dataset": "KiTS23",
+ "masks": "human",
+ "note": "sinus reference"
+}

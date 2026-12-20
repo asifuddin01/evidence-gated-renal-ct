@@ -1,0 +1,5 @@
+dataset,phase,gate,excreted_gate,kidneys,positives,gated_kidneys,called,ppv,ppv_ci,sens,sens_ci
+Merlin test split,native,on (licensed),on,6,1,0,0,,,0.0,0.000–0.793
+Merlin test split,native,on (licensed),OFF,6,1,0,0,,,0.0,0.000–0.793
+Merlin test split,contrast,OFF (not licensed),on,1359,289,0,309,0.7540453074433657,0.703–0.799,0.8062283737024222,0.757–0.848
+Merlin test split,contrast,OFF (not licensed),OFF,1359,289,0,309,0.7540453074433657,0.703–0.799,0.8062283737024222,0.757–0.848

@@ -1,0 +1,4 @@
+dataset,phase,gate,searched,scans_with_a_cyst,cysts,median_size_mm,scans,positives,called,ppv,ppv_ci,sens,sens_ci,unsupported,unsupported_ci
+Merlin test split,contrast,on (licensed),2445,391,562,,1055,523,216,0.9768518518518519,0.947–0.990,0.40344168260038243,0.362–0.446,0.009398496240601503,0.004–0.022
+Merlin test split,native,OFF (not licensed),6,0,0,,3,3,0,,,0.0,0.000–0.561,,
+Merlin test split,indeterminate,OFF (not licensed),24,3,8,19.773000000000003,11,7,3,1.0,0.439–1.000,0.42857142857142855,0.158–0.750,0.0,0.000–0.490

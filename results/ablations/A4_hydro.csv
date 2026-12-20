@@ -1,0 +1,4 @@
+dataset,phase,gate,scans,positives,called,ppv,ppv_ci,sens,sens_ci,unsupported,unsupported_ci
+Merlin test split,contrast,on (licensed),1144,110,18,0.5555555555555556,0.337–0.754,0.09090909090909091,0.050–0.159,0.007736943907156673,0.004–0.015
+Merlin test split,native,on (licensed),5,0,0,,,,,0.0,0.000–0.434
+Merlin test split,indeterminate,OFF (not licensed),7,0,4,0.0,0.000–0.490,,,0.5714285714285714,0.250–0.842

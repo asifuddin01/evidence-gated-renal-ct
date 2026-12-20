@@ -1,0 +1,11 @@
+job,status,because,checked
+nnU-Net baseline,CHECK,env nnUNet_raw (warn); env nnUNet_preprocessed (warn); env nnUNet_results (warn); cases with image + label (warn),2026-10-21 19:49
+stones (9c),READY,,2026-10-21 19:49
+Merlin generator,BLOCKED,merlin-vlm (missing); Merlin report generator (missing),2026-10-21 19:49
+NV-Reason-CT,BLOCKED,transformers (missing); NV-Reason-CT (missing),2026-10-21 19:49
+Hulu-Med-14B,BLOCKED,transformers (missing); accelerate (missing); Hulu-Med-14B (bf16) (missing),2026-10-21 19:49
+Hulu-Med-32B 8-bit,BLOCKED,transformers (missing); accelerate (missing); bitsandbytes (missing); Hulu-Med-32B (8-bit) (missing),2026-10-21 19:49
+MedGemma 1.5,BLOCKED,transformers (missing); accelerate (missing); MedGemma 1.5 4B (missing),2026-10-21 19:49
+Pillar-0 probe (optional),CHECK,Pillar-0 abdomen CT (warn),2026-10-21 19:49
+mask provenance,READY,,2026-10-21 19:49
+downloads + nnU-Net preprocessing,CHECK,budget (warn),2026-10-21 19:49

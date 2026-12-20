@@ -1,0 +1,15 @@
+{
+ "feature": "fluid_frac",
+ "threshold": 0.324025,
+ "target_specificity": 0.95,
+ "fitted_on": "train",
+ "label": "hydronephrosis",
+ "n_train": 4392,
+ "n_test": 1149,
+ "test": {
+  "tp": 36,
+  "fn": 74,
+  "tn": 991,
+  "fp": 48
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "version": "2.18.0",
+ "task": "total",
+ "fast": true,
+ "kidney_labels": {
+  "2": "kidney_right",
+  "3": "kidney_left",
+  "23": "kidney_cyst_left",
+  "24": "kidney_cyst_right"
+ },
+ "kernel": "f:\\kidney\\code\\.venv\\Scripts\\python.exe"
+}

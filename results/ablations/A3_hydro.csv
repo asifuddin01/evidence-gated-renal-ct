@@ -1,0 +1,19 @@
+dataset,level,reference,t_present,frozen,scans,positives,called,tp,ppv,ppv_ci,sens,sens_ci,recall,recall_ci,precision,precision_ci,unsupported,unsupported_ci,denied
+Merlin test (contrast + native),scan,hydronephrosis label,0.254032,False,1149.0,110.0,312,77.0,0.2467948717948718,0.202–0.298,0.7,0.609–0.778,,,,,,,
+Merlin test (contrast + native),scan,hydronephrosis label,0.29637,False,1149.0,110.0,149,47.0,0.31543624161073824,0.246–0.394,0.42727272727272725,0.339–0.521,,,,,,,
+Merlin test (contrast + native),scan,hydronephrosis label,0.338709,False,1149.0,110.0,65,31.0,0.47692307692307695,0.360–0.596,0.2818181818181818,0.206–0.372,,,,,,,
+Merlin test (contrast + native),scan,hydronephrosis label,0.381047,False,1149.0,110.0,33,15.0,0.45454545454545453,0.298–0.620,0.13636363636363635,0.084–0.213,,,,,,,
+Merlin test (contrast + native),scan,hydronephrosis label,0.423386,True,1149.0,110.0,18,10.0,0.5555555555555556,0.337–0.754,0.09090909090909091,0.050–0.159,,,,,,,
+Merlin test (contrast + native),scan,hydronephrosis label,0.465725,False,1149.0,110.0,10,4.0,0.4,0.168–0.687,0.03636363636363636,0.014–0.090,,,,,,,
+Merlin test (contrast + native),scan,hydronephrosis label,0.508063,False,1149.0,110.0,4,3.0,0.75,0.301–0.954,0.02727272727272727,0.009–0.077,,,,,,,
+Merlin test (contrast + native),scan,hydronephrosis label,0.571571,False,1149.0,110.0,2,1.0,0.5,0.095–0.905,0.00909090909090909,0.002–0.050,,,,,,,
+Merlin test (contrast + native),scan,hydronephrosis label,0.635079,False,1149.0,110.0,2,1.0,0.5,0.095–0.905,0.00909090909090909,0.002–0.050,,,,,,,
+Merlin 476,scan (weighted),curated hydronephrosis label,0.254032,False,,,105,,,,,,0.6836093660765278,0.58–0.79,0.19314239612747075,0.15–0.26,0.22258078874744053,0.16–0.29,0.0
+Merlin 476,scan (weighted),curated hydronephrosis label,0.29637,False,,,46,,,,,,0.36464877213021135,0.26–0.48,0.3237282406624979,0.21–0.51,0.05937119795839638,0.03–0.10,0.0
+Merlin 476,scan (weighted),curated hydronephrosis label,0.338709,False,,,23,,,,,,0.20559680182752713,0.13–0.30,0.3261361920579798,0.17–0.71,0.033109291076886545,0.01–0.07,0.0
+Merlin 476,scan (weighted),curated hydronephrosis label,0.381047,False,,,6,,,,,,0.05711022272986865,0.01–0.11,0.333889816360601,0.09–1.00,0.00888008546247663,0.00–0.03,0.0
+Merlin 476,scan (weighted),curated hydronephrosis label,0.423386,True,,,0,,,,,,0.0,0.00–0.00,,,0.0,0.00–0.00,0.0
+Merlin 476,scan (weighted),curated hydronephrosis label,0.465725,False,,,0,,,,,,0.0,0.00–0.00,,,0.0,0.00–0.00,0.0
+Merlin 476,scan (weighted),curated hydronephrosis label,0.508063,False,,,0,,,,,,0.0,0.00–0.00,,,0.0,0.00–0.00,0.0
+Merlin 476,scan (weighted),curated hydronephrosis label,0.571571,False,,,0,,,,,,0.0,0.00–0.00,,,0.0,0.00–0.00,0.0
+Merlin 476,scan (weighted),curated hydronephrosis label,0.635079,False,,,0,,,,,,0.0,0.00–0.00,,,0.0,0.00–0.00,0.0

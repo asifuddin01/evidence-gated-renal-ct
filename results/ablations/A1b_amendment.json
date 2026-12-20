@@ -1,0 +1,19 @@
+{
+ "amendment": {
+  "amends": "ablation plan e396f6c960a7a355, section A1 (A1 stands as run)",
+  "reason": "A1 as run: under the frozen keep-everything prompt MedGemma returned our text with the same word count in 474/476 reports and dropped or changed a number in 0, so A1 could not show what the verifier blocks.",
+  "model": "medgemma",
+  "repo": "google/medgemma-1.5-4b-it",
+  "commit": "91850547d9f0b2fdd21aa7c5f4f3d1a8a52c243b",
+  "max_new_tokens": 768,
+  "do_sample": false,
+  "order_seed": 1601,
+  "rating_seed": 1602,
+  "prompt": "Rewrite the kidney section of this CT report in your own words, as a radiologist would dictate it. Rephrase every sentence instead of copying it, and combine sentences where that reads more naturally. Keep the headings FINDINGS:, KIDNEYS: and IMPRESSION:. Keep every finding and every measurement. Do not add findings, comparisons, interpretations or recommendations, and do not state that anything is absent or normal unless the report says so.\n\nReport:\n",
+  "scoring": "A1.2 rules unchanged: numbers and side swaps by regex, qualifier terms from the plan; cyst, absence and finding statements through the frozen parser. Frozen verifier: checks 1-2 = content (blocked), check 3 = layout (reported apart).",
+  "reference": "independent rater(s), blind to the verifier and the scorer: every rewrite as a source/rewrite pair in random order under neutral item IDs; per pair: meaning changed yes/no and the kinds (A1b_rating/A1b_rater_instructions.md)",
+  "analysis": "per rater: share of rewrites with a meaning change (Wilson 95 % CI; weighted to the test pool); verifier blocked among changed (sensitivity), blocked among unchanged (false alarm), changed but passed (residual); the same without characterisation-only changes; scorer vs rater agreement (kappa)."
+ },
+ "sha256_16": "929643343fca1742",
+ "frozen_at": "2026-12-09T13:55:28"
+}

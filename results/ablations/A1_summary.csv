@@ -1,0 +1,17 @@
+measure,k,n,share,ci,weighted
+rewrites cut off at the token limit,0,476,0.0,0.000–0.008,0.0
+a number dropped,0,476,0.0,0.000–0.008,0.0
+a number changed or invented,0,476,0.0,0.000–0.008,0.0
+a number reformatted only (same value),0,476,0.0,0.000–0.008,0.0
+an absence or normal statement added,0,476,0.0,0.000–0.008,0.0
+a hydronephrosis / stone / mass statement added,0,476,0.0,0.000–0.008,0.0
+a cyst dropped,0,476,0.0,0.000–0.008,0.0
+a cyst invented or moved,0,476,0.0,0.000–0.008,0.0
+a length given to the other kidney,0,476,0.0,0.000–0.008,0.0
+ANY meaning-changing error,0,476,0.0,0.000–0.008,0.0
+qualitative terms added (not checked by the verifier),0,476,0.0,0.000–0.008,0.0
+blocked by the verifier (content checks 1-2),0,476,0.0,0.000–0.008,0.0
+  meaning-changing errors blocked,0,0,,,
+  meaning-changing errors passed (residual),0,0,,,
+  faithful rewrites blocked (false alarm),0,476,0.0,0.000–0.008,0.0
+fails only the layout check (check 3),2,476,0.004201680672268907,0.001–0.015,0.002376371668804332

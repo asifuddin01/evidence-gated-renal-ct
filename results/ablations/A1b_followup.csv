@@ -1,0 +1,10 @@
+analysis,measure,k,n,share,ci,note
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",reports whose source has the abstention clause ('no statement is made about it'),20,476,0.04201680672268908,0.027–0.064,"right kidney 12, left kidney 8"
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",rewrites that dropped the clause,12,20,0.6,0.387–0.781,"right 12/12, left 0/8"
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",rater's changed items = the clause drops,12,12,1.0,0.758–1.000,identical sets
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",full verifier (checks 1-3): rewrites rejected,430,476,0.9033613445378151,0.873–0.927,"content 2, layout only 428"
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",full verifier: rewrites issued,46,476,0.09663865546218488,0.073–0.127,43 identical to ours
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",full verifier: changed rewrites issued,0,12,0.0,0.000–0.242,all 12 rejected by the layout check only; content checks passed them
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",full verifier: faithful rewrites rejected,418,464,0.9008620689655172,0.870–0.925,
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",sensitivity: changed if R240 and R289 = no,10,476,0.02100840336134454,0.011–0.038,"batch 3 rated three times: R240, R289 yes / no / yes"
+"post hoc, Claude 2026-12-12 (not in the A1b amendment's analysis plan)",scorer flags (all repeats of our own values),30,476,0.06302521008403361,0.045–0.089,agree with rater 0/12; kappa -0.037

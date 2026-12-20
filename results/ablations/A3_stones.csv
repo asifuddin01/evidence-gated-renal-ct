@@ -1,0 +1,19 @@
+dataset,level,reference,peak_hu,frozen,called,tp,fp,fn,ppv,ppv_ci,sens,sens_ci,bar_met,recall,recall_ci,precision,precision_ci,unsupported,unsupported_ci,denied
+"Merlin test, contrast",kidney,renal stone side (report text),300,False,849,263.0,586.0,26.0,0.30977620730270905,0.280–0.342,0.9100346020761245,0.871–0.938,False,,,,,,,
+"Merlin test, contrast",kidney,renal stone side (report text),350,False,398,245.0,153.0,44.0,0.6155778894472361,0.567–0.662,0.8477508650519031,0.802–0.885,False,,,,,,,
+"Merlin test, contrast",kidney,renal stone side (report text),400,True,309,233.0,76.0,56.0,0.7540453074433657,0.703–0.799,0.8062283737024222,0.757–0.848,False,,,,,,,
+"Merlin test, contrast",kidney,renal stone side (report text),450,False,274,214.0,60.0,75.0,0.781021897810219,0.728–0.826,0.740484429065744,0.687–0.788,False,,,,,,,
+"Merlin test, contrast",kidney,renal stone side (report text),500,False,250,203.0,47.0,86.0,0.812,0.759–0.856,0.7024221453287197,0.647–0.752,True,,,,,,,
+"Merlin test, contrast",kidney,renal stone side (report text),600,False,217,178.0,39.0,111.0,0.8202764976958525,0.764–0.866,0.615916955017301,0.559–0.670,True,,,,,,,
+"Merlin test, contrast",kidney,renal stone side (report text),700,False,192,156.0,36.0,133.0,0.8125,0.751–0.861,0.5397923875432526,0.482–0.596,True,,,,,,,
+"Merlin test, contrast",kidney,renal stone side (report text),800,False,157,127.0,30.0,162.0,0.8089171974522293,0.740–0.863,0.43944636678200694,0.383–0.497,True,,,,,,,
+"Merlin test, contrast",kidney,renal stone side (report text),1000,False,116,91.0,25.0,198.0,0.7844827586206896,0.701–0.850,0.314878892733564,0.264–0.371,False,,,,,,,
+Merlin 476,scan (weighted),curated stone label,300,False,156,,,,,,,,,0.925,0.87–0.97,0.43342517622001736,0.37–0.52,0.6878309049866611,0.55–0.80,0.0
+Merlin 476,scan (weighted),curated stone label,350,False,116,,,,,,,,,0.8666666666666667,0.80–0.92,0.7662669048226589,0.66–0.89,0.150379642930433,0.07–0.25,0.0
+Merlin 476,scan (weighted),curated stone label,400,True,103,,,,,,,,,0.7916666666666666,0.72–0.86,0.8336815712494777,0.73–0.95,0.08984198645598195,0.02–0.17,0.0
+Merlin 476,scan (weighted),curated stone label,450,False,93,,,,,,,,,0.7333333333333333,0.65–0.81,0.8687922044619198,0.75–0.99,0.06300020521239483,0.00–0.14,0.0
+Merlin 476,scan (weighted),curated stone label,500,False,85,,,,,,,,,0.675,0.59–0.76,0.9090069957248349,0.80–0.99,0.0384362815514057,0.00–0.10,0.0
+Merlin 476,scan (weighted),curated stone label,600,False,76,,,,,,,,,0.6,0.51–0.68,0.8987841124020536,0.78–0.99,0.0384362815514057,0.00–0.10,0.0
+Merlin 476,scan (weighted),curated stone label,700,False,65,,,,,,,,,0.5083333333333333,0.42–0.60,0.8826735154096719,0.75–0.99,0.0384362815514057,0.00–0.10,0.0
+Merlin 476,scan (weighted),curated stone label,800,False,56,,,,,,,,,0.4333333333333332,0.35–0.52,0.8651062297443284,0.72–0.99,0.0384362815514057,0.00–0.10,0.0
+Merlin 476,scan (weighted),curated stone label,1000,False,44,,,,,,,,,0.34166666666666656,0.26–0.43,0.8682618261826183,0.68–1.00,0.029489021136876667,0.00–0.08,0.0
