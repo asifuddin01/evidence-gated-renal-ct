@@ -33,6 +33,7 @@ Department of Computer Science and Engineering, BRAC University, Dhaka, Banglade
 | `splits/` | the segmentation data split on public data (KiTS23 and AMOS22 case names), ours and the nnU-Net fold-0 version |
 | `results/` | aggregate result tables, laid out as the pipeline's `data/derived/results/` folder, plus `segmenter/` (training log) |
 | `environment/` | pinned package lists for the five Python environments; `requirements.txt` points to the main one |
+| `figures/` | the scripts that drew the paper's figures from the result files: `make_figures_public.py` (Figs. 2–8 and S1–S3; run with `--sources` set to a folder that holds `results/`) and `fig1_public_build.py` (Fig. 1); Fig. S2 also needs per-case measurement pairs that are not included |
 | `MANIFEST.csv` | size and SHA-256 of every file in this repository |
 | `CITATION.cff` | how to cite this release |
 
@@ -187,7 +188,7 @@ to the 2,339-scan test pool where the notebooks say so (the paper's Eqs. 1–2).
 ## About this release
 
 - Version v1.0.0, prepared on 2026-12-20 from the project's repository as a public-data-only copy (see above), with
-  a single commit of history.
+  a fresh history.
 - Housekeeping cells that did not produce results were removed (disk clean-up, folder maps, a one-off Hugging Face
   login), the A1b cells were placed after A1.2 in notebook 16, and an early draft of the stage-8 notebook, replaced by
   08a and 08b, was left out.
